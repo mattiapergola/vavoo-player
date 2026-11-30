@@ -1,6 +1,16 @@
 #EXTM3U
-# Partite di oggi e stream Gist - generato il 2026-11-30 07:55 CET
+# Partite di oggi e stream Gist - generato il 2026-11-30 19:40 CET
 #EXTINF:-1 tvg-id="volley1" tvg-logo="https://i.ytimg.com/vi/uOacNNXjNVs/hq720.jpg" tvg-name="LIGA PERUANA DE VOLEY - DEPORTIVO GEMINIS vs UNIVERSITARIO",LIGA PERUANA DE VOLEY - DEPORTIVO GEMINIS vs UNIVERSITARIO
 https://live-evg20.tv360.bitel.com.pe/5okWQTczmeuuUUCirLqObw/1796078244/bitel/Latina-UDP_abr/bitel/Latina-udp_720p/chunks.m3u8
-#EXTINF:-1 tvg-id="volley2" tvg-logo="https://i.postimg.cc/wj6zGrcx/peru.png" tvg-name="Geminis W vs Universitario de Deportes W | LNSV Women",Geminis W vs Universitario de Deportes W | LNSV Women
-https://www.facebook.com/100044935040872/videos/1174667751804493
+#EXTINF:-1 tvg-id="volley2" tvg-logo="https://i.postimg.cc/YSdpCpgC/TAURON-Liga-landscape.png" tvg-name="Rzeszow vs GKS Katowice |  PlusLiga",Rzeszow vs GKS Katowice |  PlusLiga
+https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite05.superabbit77hd.skin%2Fes%2Fvolleyball%2Fpoland-plus-liga-2284521%2Frzeszow-vs-gks-katowice.html&redirect_stream=true&api_password=Milito22.
+#EXTINF:-1 tvg-id="volley3" tvg-logo="https://i.postimg.cc/YSdpCpgC/TAURON-Liga-landscape.png" tvg-name="Asseco Resovia Rzeszow vs GKS Katowice |  Tauron Liga Men Round 9",Asseco Resovia Rzeszow vs GKS Katowice |  Tauron Liga Men Round 9
+https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite05.superabbit77hd.skin%2Fes%2Fvolleyball%2Ftauron-liga-men-round-9-2287658%2Fasseco-resovia-rzeszow-vs-gks-katowice.html&redirect_stream=true&api_password=Milito22.
+#EXTINF:-1 tvg-id="volley4" tvg-logo="https://i.postimg.cc/YSdpCpgC/TAURON-Liga-landscape.png" tvg-name="Bielsko-Biala F vs Chemik Police F |  TAURON Liga Women",Bielsko-Biala F vs Chemik Police F |  TAURON Liga Women
+https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite05.superabbit77hd.skin%2Fes%2Fvolleyball%2Ftauron-liga-women-2286612%2Fbielsko-biala-women-vs-chemik-police-women.html&redirect_stream=true&api_password=Milito22.
+#EXTINF:-1 tvg-id="volley5" tvg-logo="https://i.ytimg.com/vi/ynJlvL9lNfM/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLCU5NSbPYnCi9a81a_qstKR7DTiKA" tvg-name="Futura Volley Giovani F vs Imola Women |  Serie A2 Femenina",Futura Volley Giovani F vs Imola Women |  Serie A2 Femenina
+https://omgtvreal.dpdns.org/yt-play?token=MattiaPergola00&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DynJlvL9lNfM
+#EXTINF:-1 tvg-id="volley6" tvg-logo="https://i.postimg.cc/YSdpCpgC/TAURON-Liga-landscape.png" tvg-name="PGE Projekt Warszawa vs Energa Trefl Gdansk |  Tauron Liga Men Round 9",PGE Projekt Warszawa vs Energa Trefl Gdansk |  Tauron Liga Men Round 9
+https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite05.superabbit77hd.skin%2Fes%2Fvolleyball%2Ftauron-liga-men-round-9-2287681%2Fpge-projekt-warszawa-vs-energa-trefl-gdansk.html&redirect_stream=true&api_password=Milito22.
+#EXTINF:-1 tvg-id="volley7" tvg-logo="https://i.postimg.cc/hGPdWcyd/superligabrazil.png" tvg-name="Fluminense vs Pinheiros | Superliga Brasileira Feminina",Fluminense vs Pinheiros | Superliga Brasileira Feminina
+https://rdcanais.org/sportv2
