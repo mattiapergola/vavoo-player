@@ -1,5 +1,5 @@
 #EXTM3U
-# Partite di oggi e stream Gist - generato il 2026-12-07 07:55 CET
+# Partite di oggi e stream Gist - generato il 2026-12-07 19:45 CET
 #EXTINF:-1 tvg-id="volley1" tvg-logo="https://assets-jpcust.jwpsrv.com/thumbnails/WgQvo8TL-480.jpg" tvg-name="GKS Katowice vs Energa Trefl Gdańsk - Liga de Polonia",GKS Katowice vs Energa Trefl Gdańsk - Liga de Polonia
 https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite05.superabbit77hd.skin%2Fes%2Fvolleyball%2Fpoland-plus-liga-2294053%2Fgks-katowice-vs-gdansk.html&redirect_stream=true&api_password=Milito22.
 #EXTINF:-1 tvg-id="volley2" tvg-logo="https://i.postimg.cc/wj6zGrcx/peru.png" tvg-name="San Martin de Porres W vs Rebaza Acosta W | LNSV Women",San Martin de Porres W vs Rebaza Acosta W | LNSV Women
@@ -14,3 +14,7 @@ https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fs
 https://rdcanais.org/sportv2
 #EXTINF:-1 tvg-id="volley7" tvg-logo="https://i.ytimg.com/vi/0H28xZVORpI/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLAwPl0iWL48KXo9lSyfe3zypdccdA" tvg-name="Aras Kargo vs Besiktas| Sultanlar ligi",Aras Kargo vs Besiktas| Sultanlar ligi
 https://omgtvreal.dpdns.org/yt-play?token=MattiaPergola00&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D0H28xZVORpI
+#EXTINF:-1 tvg-id="volley8" tvg-logo="https://i.postimg.cc/7PKGtJ1m/russia.jpg" tvg-name="MGTU Moscow vs Novosibirsk | Russian Superleague",MGTU Moscow vs Novosibirsk | Russian Superleague
+https://tele2dvrnat03-04.cdnvideo.ru/stream/NAT_OTC_ww2c28d5412dd75bf975fb951c740a30/hls/1920x1080@4504/playlist.m3u8?e=1796651866&md5=z3eARaPKpfwXo1DBizmgdQ
+#EXTINF:-1 tvg-id="volley9" tvg-logo="https://i.postimg.cc/7PKGtJ1m/russia.jpg" tvg-name="Uralochka-NTMK W vs Odintsovo W | Russian Women Superleague",Uralochka-NTMK W vs Odintsovo W | Russian Women Superleague
+https://rutube.ru/play/embed/cc1b56aa4955a144f324ad58998513bb
