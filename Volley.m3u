@@ -1,8 +1,48 @@
 #EXTM3U
-# Partite di oggi e stream Gist - generato il 2026-12-09 05:02 CET
+# Partite di oggi e stream Gist - generato il 2026-12-09 11:16 CET
 #EXTINF:-1 tvg-id="volley1" tvg-logo="https://assets-jpcust.jwpsrv.com/thumbnails/h6F37yF3-480.jpg" tvg-name="Osasco São Cristóvão Saúde (BRA) VS Club Alianza Lima (PER)",Osasco São Cristóvão Saúde (BRA) VS Club Alianza Lima (PER)
 https://live-evg20.tv360.bitel.com.pe/nlP_6TnUwN3MFaVxKLHeBg/1796860092/bitel/Latina-UDP_abr/bitel/Latina-udp_720p/chunks.m3u8
 #EXTINF:-1 tvg-id="volley2" tvg-logo="https://assets-jpcust.jwpsrv.com/thumbnails/h6F37yF3-480.jpg" tvg-name="Osasco São Cristóvão Saúde (BRA) VS Club Alianza Lima (PER)",Osasco São Cristóvão Saúde (BRA) VS Club Alianza Lima (PER)
 https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite05.superabbit77hd.skin%2Fes%2Fvolleyball%2Fclub-world-championship-women-2295592%2Fosasco-women-vs-alianza-lima-women.html&redirect_stream=true&api_password=Milito22.
 #EXTINF:-1 tvg-id="volley3" tvg-logo="https://i.postimg.cc/FRgFnnGg/IMG-3520.png" tvg-name="REPLAY: Osasco W vs Alianza Lima W  | Club World Championship Women (🇬🇧)",REPLAY: Osasco W vs Alianza Lima W  | Club World Championship Women (🇬🇧)
 https://rumble.com/hls-vod/WNBvSBQbZBA/playlist.m3u8
+#EXTINF:-1 tvg-id="volley4" tvg-logo="https://i.postimg.cc/50BKmDPX/vleague.jpg" tvg-name="Rush & Cash vs Samsung Blue Fangs |  Volleyball League",Rush & Cash vs Samsung Blue Fangs |  Volleyball League
+https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite05.superabbit77hd.skin%2Fvolleyball%2Fvolleyball-league-2295594%2Frush--cash-vs-samsung-blue-fangs.html&redirect_stream=true&api_password=Milito22.
+#EXTINF:-1 tvg-id="volley5" tvg-logo="https://i.postimg.cc/50BKmDPX/vleague.jpg" tvg-name="Daejeon KGC Women vs AI Peppers Women |  Volleyball League Women",Daejeon KGC Women vs AI Peppers Women |  Volleyball League Women
+https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite05.superabbit77hd.skin%2Fvolleyball%2Fvolleyball-league-women-2295595%2Fdaejeon-kgc-women-vs-ai-peppers-women.html&redirect_stream=true&api_password=Milito22.
+#EXTINF:-1 tvg-id="volley6" tvg-logo="https://i.postimg.cc/FRgFnnGg/IMG-3520.png" tvg-name="Vakifbank Women vs Al Ahly Women |  Club World Championship Women (🇬🇧)",Vakifbank Women vs Al Ahly Women |  Club World Championship Women (🇬🇧)
+https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite05.superabbit77hd.skin%2Fvolleyball%2Fclub-world-championship-women-2295599%2Fvakifbank-women-vs-al-ahly-women.html&redirect_stream=true&api_password=Milito22.
+#EXTINF:-1 tvg-id="volley7" tvg-logo="https://i.postimg.cc/FRgFnnGg/IMG-3520.png" tvg-name="Vakifbank Women vs Al Ahly Women |  Club World Championship Women (🇵🇹)",Vakifbank Women vs Al Ahly Women |  Club World Championship Women (🇵🇹)
+https://rdcanais.org/sportv2
+#EXTINF:-1 tvg-id="volley8" tvg-logo="https://i.postimg.cc/hvNfY0rP/cev.png" tvg-name="Ziraat Bankasi vs Montpellier |  CEV Champions League",Ziraat Bankasi vs Montpellier |  CEV Champions League
+https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite05.superabbit77hd.skin%2Fvolleyball%2Fcev-champions-league-2296397%2Fziraat-bankasi-vs-montpellier.html&redirect_stream=true&api_password=Milito22.
+#EXTINF:-1 tvg-id="volley9" tvg-logo="https://i.postimg.cc/FRgFnnGg/IMG-3520.png" tvg-name="NEC Red Rockets Women vs Alianza Lima Women |  Club World Championship Women (🇬🇧)",NEC Red Rockets Women vs Alianza Lima Women |  Club World Championship Women (🇬🇧)
+https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite05.superabbit77hd.skin%2Fvolleyball%2Fclub-world-championship-women-2296404%2Fnec-red-rockets-women-vs-alianza-lima-women.html&redirect_stream=true&api_password=Milito22.
+#EXTINF:-1 tvg-id="volley10" tvg-logo="https://i.postimg.cc/hvNfY0rP/cev.png" tvg-name="Politechnika Lublin vs HAOK Mladost |  CEV Champions League",Politechnika Lublin vs HAOK Mladost |  CEV Champions League
+https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite05.superabbit77hd.skin%2Fvolleyball%2Fcev-champions-league-2296413%2Fpolitechnika-lublin-vs-haok-mladost.html&redirect_stream=true&api_password=Milito22.
+#EXTINF:-1 tvg-id="volley11" tvg-logo="https://i.postimg.cc/hvNfY0rP/cev.png" tvg-name="Luneburg vs Karlovarsko |  CEV Champions League",Luneburg vs Karlovarsko |  CEV Champions League
+https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite05.superabbit77hd.skin%2Fvolleyball%2Fcev-champions-league-2296426%2Fluneburg-vs-karlovarsko.html&redirect_stream=true&api_password=Milito22.
+#EXTINF:-1 tvg-id="volley12" tvg-logo="https://i.postimg.cc/hvNfY0rP/cev.png" tvg-name="OK Stip vs Piacenza |  CEV Cup",OK Stip vs Piacenza |  CEV Cup
+https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite05.superabbit77hd.skin%2Fvolleyball%2Fcev-cup-2296429%2Fok-stip-vs-piacenza.html&redirect_stream=true&api_password=Milito22.
+#EXTINF:-1 tvg-id="volley13" tvg-logo="https://i.postimg.cc/hvNfY0rP/cev.png" tvg-name="Berlin Recycling Volleys vs ACH Ljubljana |  CEV Champions League",Berlin Recycling Volleys vs ACH Ljubljana |  CEV Champions League
+https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite05.superabbit77hd.skin%2Fvolleyball%2Fcev-champions-league-2296436%2Fberlin-recycling-volleys-vs-ach-ljubljana.html&redirect_stream=true&api_password=Milito22.
+#EXTINF:-1 tvg-id="volley14" tvg-logo="https://i.postimg.cc/ZKtv0P98/serie-A1.png" tvg-name="Scandicci Women vs Talmassons Women |  Serie A1 Women",Scandicci Women vs Talmassons Women |  Serie A1 Women
+https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite05.superabbit77hd.skin%2Fvolleyball%2Fserie-a1-women-2296439%2Fscandicci-women-vs-talmassons-women.html&redirect_stream=true&api_password=Milito22.
+#EXTINF:-1 tvg-id="volley15" tvg-logo="https://i.postimg.cc/ZKtv0P98/serie-A1.png" tvg-name="Brescia Women vs Imoco Volley Conegliano Women |  Serie A1 Women",Brescia Women vs Imoco Volley Conegliano Women |  Serie A1 Women
+https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite05.superabbit77hd.skin%2Fvolleyball%2Fserie-a1-women-2296443%2Fbrescia-women-vs-imoco-volley-conegliano-women.html&redirect_stream=true&api_password=Milito22.
+#EXTINF:-1 tvg-id="volley16" tvg-logo="https://i.postimg.cc/ZKtv0P98/serie-A1.png" tvg-name="Bergamo Women vs Firenze Women |  Serie A1 Women",Bergamo Women vs Firenze Women |  Serie A1 Women
+https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite05.superabbit77hd.skin%2Fvolleyball%2Fserie-a1-women-2296452%2Fbergamo-women-vs-firenze-women.html&redirect_stream=true&api_password=Milito22.
+#EXTINF:-1 tvg-id="volley17" tvg-logo="https://i.postimg.cc/ZKtv0P98/serie-A1.png" tvg-name="Chieri '76 Women vs San Giovanni Women |  Serie A1 Women",Chieri '76 Women vs San Giovanni Women |  Serie A1 Women
+https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite05.superabbit77hd.skin%2Fvolleyball%2Fserie-a1-women-2296453%2Fchieri-76-women-vs-san-giovanni-women.html&redirect_stream=true&api_password=Milito22.
+#EXTINF:-1 tvg-id="volley18" tvg-logo="https://i.postimg.cc/ZKtv0P98/serie-A1.png" tvg-name="Macerata Women vs Novara Women |  Serie A1 Women",Macerata Women vs Novara Women |  Serie A1 Women
+https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite05.superabbit77hd.skin%2Fvolleyball%2Fserie-a1-women-2296454%2Fmacerata-women-vs-novara-women.html&redirect_stream=true&api_password=Milito22.
+#EXTINF:-1 tvg-id="volley19" tvg-logo="https://i.postimg.cc/ZKtv0P98/serie-A1.png" tvg-name="UYBA Busto Arsizio Women vs Cuneo Women |  Serie A1 Women",UYBA Busto Arsizio Women vs Cuneo Women |  Serie A1 Women
+https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite05.superabbit77hd.skin%2Fvolleyball%2Fserie-a1-women-2296455%2Fuyba-busto-arsizio-women-vs-cuneo-women.html&redirect_stream=true&api_password=Milito22.
+#EXTINF:-1 tvg-id="volley20" tvg-logo="https://i.postimg.cc/ZKtv0P98/serie-A1.png" tvg-name="Vallefoglia Women vs Saugella Team Monza Women |  Serie A1 Women",Vallefoglia Women vs Saugella Team Monza Women |  Serie A1 Women
+https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite05.superabbit77hd.skin%2Fvolleyball%2Fserie-a1-women-2296456%2Fvallefoglia-women-vs-saugella-team-monza-women.html&redirect_stream=true&api_password=Milito22.
+#EXTINF:-1 tvg-id="volley21" tvg-logo="https://i.postimg.cc/ZKtv0P98/serie-A1.png" tvg-name="Perugia vs Dinamo Bucuresti |  CEV Champions League",Perugia vs Dinamo Bucuresti |  CEV Champions League
+https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite05.superabbit77hd.skin%2Fvolleyball%2Fcev-champions-league-2296457%2Fperugia-vs-dinamo-bucuresti.html&redirect_stream=true&api_password=Milito22.
+#EXTINF:-1 tvg-id="volley22" tvg-logo="https://i.postimg.cc/hvNfY0rP/cev.png" tvg-name="Verona vs Tours |  CEV Champions League",Verona vs Tours |  CEV Champions League
+https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite05.superabbit77hd.skin%2Fvolleyball%2Fcev-champions-league-2296458%2Fverona-vs-tours.html&redirect_stream=true&api_password=Milito22.
+#EXTINF:-1 tvg-id="volley23" tvg-logo="https://i.postimg.cc/hvNfY0rP/cev.png" tvg-name="Sesi Bauru Women vs Zhetysu Almaty Women |  Club World Championship Women (🇬🇧)",Sesi Bauru Women vs Zhetysu Almaty Women |  Club World Championship Women (🇬🇧)
+https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite05.superabbit77hd.skin%2Fvolleyball%2Fclub-world-championship-women-2296463%2Fsesi-bauru-women-vs-zhetysu-almaty-women.html&redirect_stream=true&api_password=Milito22.
