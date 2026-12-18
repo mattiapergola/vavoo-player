@@ -1,8 +1,10 @@
 #EXTM3U
-# Partite di oggi e stream Gist - generato il 2026-12-18 02:38 CET
+# Partite di oggi e stream Gist - generato il 2026-12-18 05:29 CET
 #EXTINF:-1 tvg-id="volley1" tvg-logo="https://i.ytimg.com/vi/igxde4q0oGg/hq720.jpg" tvg-name="Norde Vôlei x Praia Clube - Ao Vivo",Norde Vôlei x Praia Clube - Ao Vivo
 https://rdcanais.org/sportv2
 #EXTINF:-1 tvg-id="volley2" tvg-logo="https://i.postimg.cc/hGPdWcyd/superligabrazil.png" tvg-name="Goias vs Guarulhos | Superliga Brasileira",Goias vs Guarulhos | Superliga Brasileira
 https://rdcanais.pro/sportv2alternativo
 #EXTINF:-1 tvg-id="volley3" tvg-logo="https://i.postimg.cc/brdckxD7/ncaa.png" tvg-name="Penn State vs Louisville | Semifinal NCAA Women",Penn State vs Louisville | Semifinal NCAA Women
 https://hugh.cdn.rumble.cloud/live/d0t27del/live-hls/pl2x-abju/chunklist_i0_DVR.m3u8
+#EXTINF:-1 tvg-id="volley4" tvg-logo="https://i.postimg.cc/brdckxD7/ncaa.png" tvg-name="Wisconsin vs Pittsburgh | Semifinal NCAA Women",Wisconsin vs Pittsburgh | Semifinal NCAA Women
+https://183.giatvcdn.com/ssh101/ssh101/volleyxall/chunks.m3u8
