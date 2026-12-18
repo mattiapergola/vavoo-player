@@ -1,10 +1,6 @@
 #EXTM3U
-# Partite di oggi e stream Gist - generato il 2026-12-18 18:48 CET
+# Partite di oggi e stream Gist - generato il 2026-12-18 22:41 CET
 #EXTINF:-1 tvg-id="volley1" tvg-logo="https://i.ytimg.com/vi/igxde4q0oGg/hq720.jpg" tvg-name="Norde Vôlei x Praia Clube - Ao Vivo",Norde Vôlei x Praia Clube - Ao Vivo
 https://rdcanais.org/sportv2
-#EXTINF:-1 tvg-id="volley2" tvg-logo="https://i.postimg.cc/YSdpCpgC/TAURON-Liga-landscape.png" tvg-name="Cuprum vs Slepsk Suwalki |  PlusLiga",Cuprum vs Slepsk Suwalki |  PlusLiga
-https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite06.superabbit77hd.skin%2Fes%2Fvolleyball%2Fpoland-plus-liga-2305739%2Fcuprum-vs-slepsk-suwalki.html&redirect_stream=true&api_password=Milito22.
-#EXTINF:-1 tvg-id="volley3" tvg-logo="https://i.postimg.cc/YSdpCpgC/TAURON-Liga-landscape.png" tvg-name="Radom F vs Mogilno Women |  TAURON Liga Women",Radom F vs Mogilno Women |  TAURON Liga Women
+#EXTINF:-1 tvg-id="volley2" tvg-logo="https://i.postimg.cc/YSdpCpgC/TAURON-Liga-landscape.png" tvg-name="Radom F vs Mogilno Women |  TAURON Liga Women",Radom F vs Mogilno Women |  TAURON Liga Women
 https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite06.superabbit77hd.skin%2Fes%2Fvolleyball%2Ftauron-liga-women-2305783%2Fradom-women-vs-mogilno-women.html&redirect_stream=true&api_password=Milito22.
-#EXTINF:-1 tvg-id="volley4" tvg-logo="https://i.postimg.cc/7PKGtJ1m/russia.jpg" tvg-name="Din. Moscow vs Krasnoyarsk | Russian Superleague",Din. Moscow vs Krasnoyarsk | Russian Superleague
-https://rutube.ru/play/embed/02fb6df9e349e16a606530b25905a1f5
