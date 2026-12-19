@@ -1,38 +1,16 @@
 #EXTM3U
-# Partite di oggi e stream Gist - generato il 2026-12-19 21:04 CET
-#EXTINF:-1 tvg-id="volley1" tvg-logo="https://img1.wallspic.com/previews/0/5/0/6/3/136050/136050-voleibol-550x310.jpg" tvg-name="Batavo Mackenzie vs Fluminense",Batavo Mackenzie vs Fluminense
+# Partite di oggi e stream Gist - generato il 2026-12-20 00:18 CET
+#EXTINF:-1 tvg-id="volley1" tvg-logo="https://img1.wallspic.com/previews/0/5/0/6/3/136050/136050-voleibol-550x310.jpg" tvg-name="ABEL Moda vs Sesc RJ Flamengo",ABEL Moda vs Sesc RJ Flamengo
 https://rdcanais.org/sportv2
-#EXTINF:-1 tvg-id="volley2" tvg-logo="https://img1.wallspic.com/previews/0/5/0/6/3/136050/136050-voleibol-550x310.jpg" tvg-name="Atletico Atenea vs Deportivo Wanka",Atletico Atenea vs Deportivo Wanka
-https://live-evg20.tv360.bitel.com.pe/T_C3IwQG3ZCyTQbsPCKOKQ/1797795834/bitel/Latina-UDP_abr/bitel/Latina-udp_480p/chunks.m3u8
-#EXTINF:-1 tvg-id="volley3" tvg-logo="https://img1.wallspic.com/previews/0/5/0/6/3/136050/136050-voleibol-550x310.jpg" tvg-name="Regatas Lima vs Circolo Sportivo Italiano",Regatas Lima vs Circolo Sportivo Italiano
+#EXTINF:-1 tvg-id="volley2" tvg-logo="https://img1.wallspic.com/previews/0/5/0/6/3/136050/136050-voleibol-550x310.jpg" tvg-name="Regatas Lima vs Circolo Sportivo Italiano",Regatas Lima vs Circolo Sportivo Italiano
+https://live-evg20.tv360.bitel.com.pe/ovycrjLUbbpIKGF7wC00ZA/1797803514/bitel/Latina-UDP_abr/bitel/Latina-udp_480p/chunks.m3u8
+#EXTINF:-1 tvg-id="volley3" tvg-logo="https://i.ytimg.com/vi/S8EO5T_G1_Y/hq720.jpg" tvg-name="Universidad San Martín de Porres vs Universitario de Deportes",Universidad San Martín de Porres vs Universitario de Deportes
 insertar
-#EXTINF:-1 tvg-id="volley4" tvg-logo="https://i.postimg.cc/FRgFnnGg/IMG-3520.png" tvg-name="REPLAY: Zawiercie vs Al Ahly|  Club World Championship",REPLAY: Zawiercie vs Al Ahly|  Club World Championship
-https://rumble.com/hls-vod/rCwblAv1oTA/playlist.m3u8
-#EXTINF:-1 tvg-id="volley5" tvg-logo="https://i.postimg.cc/W1rFzJbz/A2.jpg" tvg-name="Saturnia Acicastello vs Gioia del Colle|  Serie A2",Saturnia Acicastello vs Gioia del Colle|  Serie A2
-https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite06.superabbit77hd.skin%2Fes%2Fvolleyball%2Fitaly-serie-a2-2307064%2Fsaturnia-acicastello-vs-gioia-del-colle.html&redirect_stream=true&api_password=Milito22.
-#EXTINF:-1 tvg-id="volley6" tvg-logo="https://i.postimg.cc/YSdpCpgC/TAURON-Liga-landscape.png" tvg-name="Belchatow vs Norwid Czestochowa|  PlusLiga",Belchatow vs Norwid Czestochowa|  PlusLiga
-https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite06.superabbit77hd.skin%2Fes%2Fvolleyball%2Fpoland-plus-liga-2307065%2Fbelchatow-vs-norwid-czestochowa.html&redirect_stream=true&api_password=Milito22.
-#EXTINF:-1 tvg-id="volley7" tvg-logo="https://i.postimg.cc/W1rFzJbz/A2.jpg" tvg-name="Evolution Green Aversa vs Virtus Volley Fano|  Serie A2",Evolution Green Aversa vs Virtus Volley Fano|  Serie A2
-https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite06.superabbit77hd.skin%2Fes%2Fvolleyball%2Fitaly-serie-a2-2307085%2Fevolution-green-aversa-vs-virtus-volley-fano.html&redirect_stream=true&api_password=Milito22.
-#EXTINF:-1 tvg-id="volley8" tvg-logo="https://i.postimg.cc/FRgFnnGg/IMG-3520.png" tvg-name="Perugia vs Sirjan|  Club World Championship (🇵🇹)",Perugia vs Sirjan|  Club World Championship (🇵🇹)
-https://rdcanais.pro/sportv2alternativo
-#EXTINF:-1 tvg-id="volley9" tvg-logo="https://i.postimg.cc/FRgFnnGg/IMG-3520.png" tvg-name="Perugia vs Sirjan|  Club World Championship (🇬🇧)",Perugia vs Sirjan|  Club World Championship (🇬🇧)
-https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite06.superabbit77hd.skin%2Fes%2Fvolleyball%2Fclub-world-championship-2308285%2Fperugia-vs-sirjan.html&redirect_stream=true&api_password=Milito22.
-#EXTINF:-1 tvg-id="volley10" tvg-logo="https://i.postimg.cc/W1rFzJbz/A2.jpg" tvg-name="Reggio Emilia vs Pineto|  Serie A2",Reggio Emilia vs Pineto|  Serie A2
-https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite06.superabbit77hd.skin%2Fes%2Fvolleyball%2Fitaly-serie-a2-2307157%2Freggio-emilia-vs-pineto.html&redirect_stream=true&api_password=Milito22.
-#EXTINF:-1 tvg-id="volley11" tvg-logo="https://i.ytimg.com/vi/hQ8BFqToQK8/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLC6yNRVgCbV9bpib02wPV0PvH3m1Q" tvg-name="Brescia F vs Chieri '76 F|  Serie A1 Femenina",Brescia F vs Chieri '76 F|  Serie A1 Femenina
-https://omgtvreal.dpdns.org/yt-play?token=MattiaPergola00&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DhQ8BFqToQK8
-#EXTINF:-1 tvg-id="volley12" tvg-logo="https://i.postimg.cc/YSdpCpgC/TAURON-Liga-landscape.png" tvg-name="GKS Katowice vs Kedzierzyn-Kozle|  PlusLiga",GKS Katowice vs Kedzierzyn-Kozle|  PlusLiga
-https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite06.superabbit77hd.skin%2Fes%2Fvolleyball%2Fpoland-plus-liga-2307159%2Fgks-katowice-vs-kedzierzyn-kozle.html&redirect_stream=true&api_password=Milito22.
-#EXTINF:-1 tvg-id="volley13" tvg-logo="https://i.postimg.cc/wj6zGrcx/peru.png" tvg-name="Atenea W vs Wanka W | LNSV Women",Atenea W vs Wanka W | LNSV Women
+#EXTINF:-1 tvg-id="volley4" tvg-logo="https://i.ytimg.com/vi/sNChplKUL5k/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLA3uWBRfzANdUIOiJtciQin8u43mg" tvg-name="Atlanta W vs San Francisco W|  LOVB Women",Atlanta W vs San Francisco W|  LOVB Women
+https://omgtvreal.dpdns.org/yt-play?token=MattiaPergola00&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DsNChplKUL5k
+#EXTINF:-1 tvg-id="volley5" tvg-logo="https://i.ytimg.com/vi/bi9DFi9p9kk/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLAQbVkaAOKC6GNngdiV-vGR1cjU-g" tvg-name="Salt Lake W vs Austin W|  LOVB Women",Salt Lake W vs Austin W|  LOVB Women
+https://omgtvreal.dpdns.org/yt-play?token=MattiaPergola00&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dbi9DFi9p9kk
+#EXTINF:-1 tvg-id="volley6" tvg-logo="https://i.postimg.cc/wj6zGrcx/peru.png" tvg-name="San Martin de Porres W vs Universitario de Deportes W | LNSV Women",San Martin de Porres W vs Universitario de Deportes W | LNSV Women
 https://jireh-4-hls-video-us-isp.dps.live/hls-video/567ffde3fa319fadf3419efda25619456231dfea/latina/latina.smil/latina/livestream0/chunks.m3u8
-#EXTINF:-1 tvg-id="volley14" tvg-logo="https://i.postimg.cc/hGPdWcyd/superligabrazil.png" tvg-name="Brusque vs SESC-RJ | Superliga Brasileira Feminina",Brusque vs SESC-RJ | Superliga Brasileira Feminina
-https://amg00716-globo-amg00716c1-tcl-br-9495.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="volley15" tvg-logo="https://i.ytimg.com/vi/Us4y95JO7NU/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLBqypQpHZdXA7ai8iHxrwZ4RI5dNw" tvg-name="Gaziantep Genclik vs Onikisubat | Efeler Ligi",Gaziantep Genclik vs Onikisubat | Efeler Ligi
-https://omgtvreal.dpdns.org/yt-play?token=MattiaPergola00&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DUs4y95JO7NU%26pp%3D0gcJCeIIAYcqIYzv
-#EXTINF:-1 tvg-id="volley16" tvg-logo="https://i.ytimg.com/vi/gwpAZxW7pVs/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLCOjEKQF8T1NH8jpXIDjZqhJhVPag" tvg-name="Istanbul BB vs Spor Toto | Efeler Ligi",Istanbul BB vs Spor Toto | Efeler Ligi
-https://omgtvreal.dpdns.org/yt-play?token=MattiaPergola00&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DgwpAZxW7pVs
-#EXTINF:-1 tvg-id="volley17" tvg-logo="https://i.ytimg.com/vi/hHfKDR4smaY/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLChajBGHib5yRAwZaxj5umbMgG0KA" tvg-name="Altekma vs Istanbul GSK | Efeler Ligi",Altekma vs Istanbul GSK | Efeler Ligi
-https://omgtvreal.dpdns.org/yt-play?token=MattiaPergola00&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DhHfKDR4smaY
-#EXTINF:-1 tvg-id="volley18" tvg-logo="https://i.ytimg.com/vi/fgCSFPqL1CQ/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLDIv-pVIhpT3R6b6PqwrzdHMwmLTA" tvg-name="Fenerbahce vs Sultanbeyli | Efeler Ligi",Fenerbahce vs Sultanbeyli | Efeler Ligi
-https://omgtvreal.dpdns.org/yt-play?token=MattiaPergola00&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DfgCSFPqL1CQ
+#EXTINF:-1 tvg-id="volley7" tvg-logo="https://i.postimg.cc/hGPdWcyd/superligabrazil.png" tvg-name="Barueri vs Osasco | Superliga Brasileira Feminina",Barueri vs Osasco | Superliga Brasileira Feminina
+https://rdcanais.pro/sportv2alternativo
