@@ -1,20 +1,10 @@
 #EXTM3U
-# Partite di oggi e stream Gist - generato il 2026-12-21 15:33 CET
-#EXTINF:-1 tvg-id="volley1" tvg-logo="https://assets-jpcust.jwpsrv.com/thumbnails/q8Zdr2G2-480.jpg" tvg-name="Aluron CMC Warta Zawiercie VS Sir Safety Perugia - FINAL MUNDIAL DE CLUBES",Aluron CMC Warta Zawiercie VS Sir Safety Perugia - FINAL MUNDIAL DE CLUBES
-https://rumble.com/live-hls-dvr/RRSZYtMRBG0/playlist.m3u8
-#EXTINF:-1 tvg-id="volley2" tvg-logo="https://i.ytimg.com/vi/deY85cm0y3c/hq720.jpg" tvg-name="Liga Peruana de Voley - PERÚ vs GRUPO SOAN",Liga Peruana de Voley - PERÚ vs GRUPO SOAN
-https://live-evg20.tv360.bitel.com.pe/3XDyTU3XACn8iA90mPACPg/1797878916/bitel/Latina-UDP_abr/bitel/Latina-udp_480p/chunks.m3u8
-#EXTINF:-1 tvg-id="volley3" tvg-logo="https://i.postimg.cc/wj6zGrcx/peru.png" tvg-name="Latino Amisa W vs Alianza Lima W | LNSV Women",Latino Amisa W vs Alianza Lima W | LNSV Women
-https://redirector.rudo.video/hls-video/567ffde3fa319fadf3419efda25619456231dfea/latina/latina.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="volley4" tvg-logo="https://i.postimg.cc/7PKGtJ1m/russia.jpg" tvg-name="Gorky N. Novgorod vs Dinamo-Lo | Russian Superleague",Gorky N. Novgorod vs Dinamo-Lo | Russian Superleague
-https://rutube.ru/play/embed/02fb6df9e349e16a606530b25905a1f5
-#EXTINF:-1 tvg-id="volley5" tvg-logo="https://i.postimg.cc/7PKGtJ1m/russia.jpg" tvg-name="Zenit Kazan vs Novokuybyshevsk | Russian Superleague",Zenit Kazan vs Novokuybyshevsk | Russian Superleague
-https://rutube.ru/play/embed/cc1b56aa4955a144f324ad58998513bb
-#EXTINF:-1 tvg-id="volley6" tvg-logo="https://i.postimg.cc/YSdpCpgC/TAURON-Liga-landscape.png" tvg-name="Bielsko-Biala F vs Bydgoszcz F |  TAURON LIGA",Bielsko-Biala F vs Bydgoszcz F |  TAURON LIGA
-https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite07.superabbit77hd.skin%2Fes%2Fvolleyball%2Ftauron-liga-women-2308819%2Fbielsko-biala-women-vs-bydgoszcz-women.html&redirect_stream=true&api_password=Milito22.
-#EXTINF:-1 tvg-id="volley7" tvg-logo="https://i.postimg.cc/YSdpCpgC/TAURON-Liga-landscape.png" tvg-name="Rzeszow F vs LKS Lodz F |  TAURON  LIGA",Rzeszow F vs LKS Lodz F |  TAURON  LIGA
+# Partite di oggi e stream Gist - generato il 2026-12-21 23:25 CET
+#EXTINF:-1 tvg-id="volley1" tvg-logo="https://i.ytimg.com/vi/wbjbw8YOx3I/hq720.jpg" tvg-name="Monte Carmelo x Goiás - Ao Vivo",Monte Carmelo x Goiás - Ao Vivo
+https://rdcanais.org/sportv2
+#EXTINF:-1 tvg-id="volley2" tvg-logo="https://i.postimg.cc/YSdpCpgC/TAURON-Liga-landscape.png" tvg-name="Rzeszow F vs LKS Lodz F |  TAURON  LIGA",Rzeszow F vs LKS Lodz F |  TAURON  LIGA
 https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite07.superabbit77hd.skin%2Fes%2Fvolleyball%2Ftauron-liga-women-2308829%2Frzeszow-women-vs-lks-lodz-women.html&redirect_stream=true&api_password=Milito22.
-#EXTINF:-1 tvg-id="volley8" tvg-logo="https://i.postimg.cc/hGPdWcyd/superligabrazil.png" tvg-name="Monte Carmelo vs Goias | Superliga Brasileira",Monte Carmelo vs Goias | Superliga Brasileira
+#EXTINF:-1 tvg-id="volley3" tvg-logo="https://i.postimg.cc/hGPdWcyd/superligabrazil.png" tvg-name="Monte Carmelo vs Goias | Superliga Brasileira",Monte Carmelo vs Goias | Superliga Brasileira
 https://rdcanais.pro/sportv2alternativo
-#EXTINF:-1 tvg-id="volley9" tvg-logo="https://i.postimg.cc/hGPdWcyd/superligabrazil.png" tvg-name="Praia Clube vs Montes Claros | Superliga Brasileira",Praia Clube vs Montes Claros | Superliga Brasileira
+#EXTINF:-1 tvg-id="volley4" tvg-logo="https://i.postimg.cc/hGPdWcyd/superligabrazil.png" tvg-name="Praia Clube vs Montes Claros | Superliga Brasileira",Praia Clube vs Montes Claros | Superliga Brasileira
 https://amg00716-globo-amg00716c1-tcl-br-9495.playouts.now.amagi.tv/playlist.m3u8
