@@ -1,10 +1,8 @@
 #EXTM3U
-# Partite di oggi e stream Gist - generato il 2026-12-21 23:25 CET
+# Partite di oggi e stream Gist - generato il 2026-12-22 04:27 CET
 #EXTINF:-1 tvg-id="volley1" tvg-logo="https://i.ytimg.com/vi/wbjbw8YOx3I/hq720.jpg" tvg-name="Monte Carmelo x Goiás - Ao Vivo",Monte Carmelo x Goiás - Ao Vivo
 https://rdcanais.org/sportv2
-#EXTINF:-1 tvg-id="volley2" tvg-logo="https://i.postimg.cc/YSdpCpgC/TAURON-Liga-landscape.png" tvg-name="Rzeszow F vs LKS Lodz F |  TAURON  LIGA",Rzeszow F vs LKS Lodz F |  TAURON  LIGA
-https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite07.superabbit77hd.skin%2Fes%2Fvolleyball%2Ftauron-liga-women-2308829%2Frzeszow-women-vs-lks-lodz-women.html&redirect_stream=true&api_password=Milito22.
-#EXTINF:-1 tvg-id="volley3" tvg-logo="https://i.postimg.cc/hGPdWcyd/superligabrazil.png" tvg-name="Monte Carmelo vs Goias | Superliga Brasileira",Monte Carmelo vs Goias | Superliga Brasileira
+#EXTINF:-1 tvg-id="volley2" tvg-logo="https://i.postimg.cc/x1Tpyw4G/Captura-de-pantalla-2026-12-21-a-la(s)-3-35-24-p-m.png" tvg-name="Madison W vs Nebraska W |  LOVB Women",Madison W vs Nebraska W |  LOVB Women
+https://omgtvreal.dpdns.org/yt-play?token=MattiaPergola00&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DQDXt8W2sTIc
+#EXTINF:-1 tvg-id="volley3" tvg-logo="https://i.postimg.cc/hGPdWcyd/superligabrazil.png" tvg-name="Minas vs Praia Clube | Superliga Brasileira Feminina",Minas vs Praia Clube | Superliga Brasileira Feminina
 https://rdcanais.pro/sportv2alternativo
-#EXTINF:-1 tvg-id="volley4" tvg-logo="https://i.postimg.cc/hGPdWcyd/superligabrazil.png" tvg-name="Praia Clube vs Montes Claros | Superliga Brasileira",Praia Clube vs Montes Claros | Superliga Brasileira
-https://amg00716-globo-amg00716c1-tcl-br-9495.playouts.now.amagi.tv/playlist.m3u8
