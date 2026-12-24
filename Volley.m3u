@@ -1,4 +1,12 @@
 #EXTM3U
-# Partite di oggi e stream Gist - generato il 2026-12-24 00:59 CET
+# Partite di oggi e stream Gist - generato il 2026-12-24 06:20 CET
 #EXTINF:-1 tvg-id="volley1" tvg-logo="https://i.ytimg.com/vi/wbjbw8YOx3I/hq720.jpg" tvg-name="Monte Carmelo x Goiás - Ao Vivo",Monte Carmelo x Goiás - Ao Vivo
 https://rdcanais.org/sportv2
+#EXTINF:-1 tvg-id="volley2" tvg-logo="https://i.postimg.cc/x1Tpyw4G/Captura-de-pantalla-2026-12-21-a-la(s)-3-35-24-p-m.png" tvg-name="Nebraska W vs San Francisco Dons W  |  LOVB Women",Nebraska W vs San Francisco Dons W  |  LOVB Women
+https://omgtvreal.dpdns.org/yt-play?token=MattiaPergola00&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D0boRucIRxhs
+#EXTINF:-1 tvg-id="volley3" tvg-logo="https://i.postimg.cc/50BKmDPX/vleague.jpg" tvg-name="KB Stars vs Samsung Blue Fangs, Volleyball League",KB Stars vs Samsung Blue Fangs, Volleyball League
+https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite07.superabbit77hd.skin%2Fes%2Fvolleyball%2Fvolleyball-league-2310153%2Fkb-stars-vs-samsung-blue-fangs.html&redirect_stream=true&api_password=Milito22.
+#EXTINF:-1 tvg-id="volley4" tvg-logo="https://i.postimg.cc/50BKmDPX/vleague.jpg" tvg-name="Hungkuk F vs AI Peppers Women, Volleyball League",Hungkuk F vs AI Peppers Women, Volleyball League
+https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite07.superabbit77hd.skin%2Fes%2Fvolleyball%2Fvolleyball-league-women-2310154%2Fincheon-heungkuk-pink-spiders-women-vs-ai-peppers-women.html&redirect_stream=true&api_password=Milito22.
+#EXTINF:-1 tvg-id="volley5" tvg-logo="https://i.postimg.cc/7PKGtJ1m/russia.jpg" tvg-name="Novyi Urengoy vs Kemerovo | Russian Superleague",Novyi Urengoy vs Kemerovo | Russian Superleague
+https://rutube.ru/play/embed/cc1b56aa4955a144f324ad58998513bb
