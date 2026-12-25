@@ -4,7 +4,7 @@
 https://geil.to/live/play/1225653759
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="Rai2.it" tvg-name="RAI 2" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/Rai2.it.png" channel="Rai2.it" group-title="TV Sat",RAI 2
-https://geil.to/live/play/1939210164
+https://geil.to/live/play/246253359
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="Rai3.it" tvg-name="RAI 3" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/Rai3.it.png" channel="Rai3.it" group-title="TV Sat",RAI 3
 https://geil.to/live/play/869117599
@@ -16,10 +16,10 @@ https://geil.to/live/play/2235732004
 https://geil.to/live/play/2235732004
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="Canale5.it" tvg-name="CANALE 5" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/Canale5.it.png" channel="Canale5.it" group-title="Intrattenimento",CANALE 5
-https://geil.to/live/play/1534161807
+https://geil.to/live/play/1101559666
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="Canale5.it" tvg-name="CANALE 5" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/Canale5.it.png" channel="Canale5.it" group-title="TV Sat",CANALE 5
-https://geil.to/live/play/1534161807
+https://geil.to/live/play/1101559666
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="La7.it" tvg-name="LA7" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/La7.it.png" channel="La7.it" group-title="Intrattenimento",LA7
 https://geil.to/live/play/775530063
@@ -54,26 +54,26 @@ https://geil.to/live/play/2179822223
 #EXTINF:-1 tvg-id="" tvg-name="RAI 4K" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/Rai4k.it.png" channel="" group-title="TV Sat",RAI 4K
 https://geil.to/live/play/3582607806
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
-#EXTINF:-1 tvg-id="Iris.it" tvg-name="IRIS" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/Iris.it.png" channel="Iris.it" group-title="Cinema",IRIS
-https://geil.to/live/play/576490047
+#EXTINF:-1 tvg-id="" tvg-name="RAI 4K" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/Rai4k.it.png" channel="" group-title="TV Sat",RAI 4K
+https://geil.to/live/play/2049087681
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
-#EXTINF:-1 tvg-id="Iris.it" tvg-name="IRIS" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/Iris.it.png" channel="Iris.it" group-title="TV Sat",IRIS
-https://geil.to/live/play/576490047
+#EXTINF:-1 tvg-id="" tvg-name="RAI 4K" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/Rai4k.it.png" channel="" group-title="TV Sat",RAI 4K
+https://geil.to/live/play/374675593
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="La5.it" tvg-name="LA5" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/La5.it.png" channel="La5.it" group-title="Cinema",LA5
-https://geil.to/live/play/84139639
+https://geil.to/live/play/1425667375
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="La5.it" tvg-name="LA5" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/La5.it.png" channel="La5.it" group-title="TV Sat",LA5
-https://geil.to/live/play/84139639
+https://geil.to/live/play/1425667375
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="Rai5.it" tvg-name="RAI 5" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/Rai5.it.png" channel="Rai5.it" group-title="TV Sat",RAI 5
-https://geil.to/live/play/3163380543
+https://geil.to/live/play/3249873828
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="RaiMovie.it" tvg-name="RAI MOVIE" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/RaiMovie.it.png" channel="RaiMovie.it" group-title="Cinema",RAI MOVIE
-https://geil.to/live/play/1925964148
+https://geil.to/live/play/2835672487
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="RaiMovie.it" tvg-name="RAI MOVIE" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/RaiMovie.it.png" channel="RaiMovie.it" group-title="TV Sat",RAI MOVIE
-https://geil.to/live/play/1925964148
+https://geil.to/live/play/2835672487
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="RaiPremium.it" tvg-name="RAI PREMIUM" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/RaiPremium.it.png" channel="RaiPremium.it" group-title="Cinema",RAI PREMIUM
 https://geil.to/live/play/2828455552
@@ -94,13 +94,16 @@ https://geil.to/live/play/1133734972
 https://geil.to/live/play/1133734972
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="cielo.it" tvg-name="CIELO" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/cielo.it.png" channel="cielo.it" group-title="TV Sat",CIELO
-https://geil.to/live/play/3743894403
+https://geil.to/live/play/2719953688
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+#EXTINF:-1 tvg-id="Mediaset20.it" tvg-name="20 MEDIASET" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/Mediaset20.it.png" channel="Mediaset20.it" group-title="TV Sat",20 MEDIASET
+https://geil.to/live/play/1230338185
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+#EXTINF:-1 tvg-id="Mediaset20.it" tvg-name="20 MEDIASET" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/Mediaset20.it.png" channel="Mediaset20.it" group-title="TV Sat",20 MEDIASET
+https://geil.to/live/play/633342961
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="Mediaset20.it" tvg-name="20 MEDIASET" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/Mediaset20.it.png" channel="Mediaset20.it" group-title="TV Sat",20 MEDIASET
 https://geil.to/live/play/3134481201
-#EXTVLCOPT:http-user-agent=okhttp/4.11.0
-#EXTINF:-1 tvg-id="RAISport.it" tvg-name="RAI SPORT" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/rai-sport-hd-it.svg" channel="RAISport.it" group-title="TV Sat",RAI SPORT
-https://geil.to/live/play/2924135092
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="RAISport.it" tvg-name="RAI SPORT" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/rai-sport-hd-it.svg" channel="RAISport.it" group-title="TV Sat",RAI SPORT
 https://geil.to/live/play/551730224
@@ -124,25 +127,25 @@ https://geil.to/live/play/1785098768
 https://geil.to/live/play/1785098768
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="DISCOVERY DMAX" tvg-name="DISCOVERY DMAX" channel="DISCOVERY DMAX" group-title="Documentary",DISCOVERY DMAX
-https://geil.to/live/play/3710269273
+https://geil.to/live/play/519469620
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="DISCOVERY DMAX" tvg-name="DISCOVERY DMAX" channel="DISCOVERY DMAX" group-title="Intrattenimento",DISCOVERY DMAX
-https://geil.to/live/play/3710269273
+https://geil.to/live/play/519469620
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="DMAX.it" tvg-name="DMAX" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/DMAX.it.png" channel="DMAX.it" group-title="Intrattenimento",DMAX
 https://geil.to/live/play/3803638765
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="DISCOVERY DMAX" tvg-name="DISCOVERY DMAX" channel="DISCOVERY DMAX" group-title="TV Sat",DISCOVERY DMAX
-https://geil.to/live/play/3710269273
+https://geil.to/live/play/519469620
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="DMAX.it" tvg-name="DMAX" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/DMAX.it.png" channel="DMAX.it" group-title="TV Sat",DMAX
 https://geil.to/live/play/3803638765
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="Real.Time.it" tvg-name="REAL TIME" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/Real.Time.it.png" channel="Real.Time.it" group-title="Intrattenimento",REAL TIME
-https://geil.to/live/play/2251241999
+https://geil.to/live/play/1574975196
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="Real.Time.it" tvg-name="REAL TIME" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/Real.Time.it.png" channel="Real.Time.it" group-title="TV Sat",REAL TIME
-https://geil.to/live/play/2251241999
+https://geil.to/live/play/1574975196
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="Cine34.it" tvg-name="CINE34" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/Cine34.it.png" channel="Cine34.it" group-title="Cinema",CINE34
 https://geil.to/live/play/1768670187
@@ -154,16 +157,16 @@ https://geil.to/live/play/1768670187
 https://geil.to/live/play/2113273064
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="Focus.it" tvg-name="FOCUS" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/Focus.it.png" channel="Focus.it" group-title="Documentary",FOCUS
-https://geil.to/live/play/3439223610
+https://geil.to/live/play/2982550433
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="Focus.it" tvg-name="FOCUS" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/Focus.it.png" channel="Focus.it" group-title="TV Sat",FOCUS
 https://geil.to/live/play/2113273064
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="Focus.it" tvg-name="FOCUS" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/Focus.it.png" channel="Focus.it" group-title="TV Sat",FOCUS
-https://geil.to/live/play/3439223610
+https://geil.to/live/play/2982550433
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="RTL1025.it" tvg-name="RTL 102.5" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/RTL1025.it.png" channel="RTL1025.it" group-title="Music",RTL 102.5
-https://geil.to/live/play/3168132911
+https://geil.to/live/play/1729811452
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="DISCOVERY GIALLO" tvg-name="DISCOVERY GIALLO" channel="DISCOVERY GIALLO" group-title="Documentary",DISCOVERY GIALLO
 https://geil.to/live/play/4257908524
@@ -189,20 +192,26 @@ https://geil.to/live/play/3420407456
 #EXTINF:-1 tvg-id="Boing.it" tvg-name="BOING" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/Boing.it.png" channel="Boing.it" group-title="Kids",BOING
 https://geil.to/live/play/3373510242
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
+#EXTINF:-1 tvg-id="Boing.it" tvg-name="BOING" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/Boing.it.png" channel="Boing.it" group-title="Kids",BOING
+https://geil.to/live/play/3841982646
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="Boing.it" tvg-name="BOING" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/Boing.it.png" channel="Boing.it" group-title="TV Sat",BOING
 https://geil.to/live/play/3373510242
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
+#EXTINF:-1 tvg-id="Boing.it" tvg-name="BOING" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/Boing.it.png" channel="Boing.it" group-title="TV Sat",BOING
+https://geil.to/live/play/3841982646
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="K2.it" tvg-name="K2" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/K2.it.png" channel="K2.it" group-title="Kids",K2
 https://geil.to/live/play/3037871903
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="K2.it" tvg-name="K2" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/K2.it.png" channel="K2.it" group-title="Kids",K2
-https://geil.to/live/play/2255724318
+https://geil.to/live/play/11090349
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="K2.it" tvg-name="K2" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/K2.it.png" channel="K2.it" group-title="TV Sat",K2
 https://geil.to/live/play/3037871903
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="K2.it" tvg-name="K2" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/K2.it.png" channel="K2.it" group-title="TV Sat",K2
-https://geil.to/live/play/2255724318
+https://geil.to/live/play/11090349
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="RaiGulp.it" tvg-name="RAI GULP" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/RaiGulp.it.png" channel="RaiGulp.it" group-title="Kids",RAI GULP
 https://geil.to/live/play/1803677691
@@ -215,6 +224,12 @@ https://geil.to/live/play/1890950169
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="RaiYoyo.it" tvg-name="RAI YOYO" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/RaiYoyo.it.png" channel="RaiYoyo.it" group-title="TV Sat",RAI YOYO
 https://geil.to/live/play/1890950169
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+#EXTINF:-1 tvg-id="-frisbee-.it" tvg-name="FRISBEE" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/-frisbee-.it.png" channel="-frisbee-.it" group-title="Kids",FRISBEE
+https://geil.to/live/play/1995860185
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+#EXTINF:-1 tvg-id="-frisbee-.it" tvg-name="FRISBEE" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/-frisbee-.it.png" channel="-frisbee-.it" group-title="TV Sat",FRISBEE
+https://geil.to/live/play/1995860185
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="CARTOONITO.it" tvg-name="CARTOONITO" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/CARTOONITO.it.png" channel="CARTOONITO.it" group-title="Kids",CARTOONITO
 https://geil.to/live/play/1907000512
@@ -229,10 +244,10 @@ https://geil.to/live/play/1907000512
 https://geil.to/live/play/2178717282
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="Super!.it" tvg-name="SUPER!" channel="Super!.it" group-title="Kids",SUPER!
-https://geil.to/live/play/2900362153
+https://geil.to/live/play/3550030443
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="Super!.it" tvg-name="SUPER!" channel="Super!.it" group-title="TV Sat",SUPER!
-https://geil.to/live/play/2900362153
+https://geil.to/live/play/3550030443
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="SkyTG24.it" tvg-name="SKY TG24" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/SkyTG24.it.png" channel="SkyTG24.it" group-title="News",SKY TG24
 https://geil.to/live/play/3376031355
@@ -250,25 +265,28 @@ https://geil.to/live/play/3538009430
 https://geil.to/live/play/3965701937
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="RSILA1.it" tvg-name="RSI LA 1" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/RSILA1.it.png" channel="RSILA1.it" group-title="TV Sat",RSI LA 1
-https://geil.to/live/play/2290395046
+https://geil.to/live/play/2455610203
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="RSILA2.it" tvg-name="RSI LA 2" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/RSILA2.it.png" channel="RSILA2.it" group-title="TV Sat",RSI LA 2
-https://geil.to/live/play/3590183307
+https://geil.to/live/play/3475299702
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+#EXTINF:-1 tvg-id="DAZN2.it" tvg-name="DAZN 2" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/DAZN2.it.png" channel="DAZN2.it" group-title="Sport",DAZN 2
+https://geil.to/live/play/363506221
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="DAZN3.it" tvg-name="DAZN 3" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/DAZN3.it.png" channel="DAZN3.it" group-title="Sport",DAZN 3
 https://geil.to/live/play/684360605
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="SkySportUno.it" tvg-name="SKY SPORT UNO" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/SkySportUno.it.png" channel="SkySportUno.it" group-title="Sport",SKY SPORT UNO
-https://geil.to/live/play/210669162
+https://geil.to/live/play/3192996672
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="SkySportArena.it" tvg-name="SKY SPORT ARENA" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/SkySportArena.it.png" channel="SkySportArena.it" group-title="Sport",SKY SPORT ARENA
-https://geil.to/live/play/2555960713
+https://geil.to/live/play/3007400791
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="Eurosport1.it" tvg-name="EUROSPORT 1" channel="Eurosport1.it" group-title="Sport",EUROSPORT 1
 https://geil.to/live/play/3448075317
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="Eurosport2.it" tvg-name="EUROSPORT 2" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/Eurosport2.it.png" channel="Eurosport2.it" group-title="Sport",EUROSPORT 2
-https://geil.to/live/play/2317684453
+https://geil.to/live/play/2283887097
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="SkySportCalcio.it" tvg-name="SKY SPORT CALCIO" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/SkySportCalcio.it.png" channel="SkySportCalcio.it" group-title="Sport",SKY SPORT CALCIO
 https://geil.to/live/play/449990998
@@ -278,6 +296,9 @@ https://geil.to/live/play/2289038972
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="SkySportTennis.it" tvg-name="SKY SPORT TENNIS" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/SkySportTennis.it.png" channel="SkySportTennis.it" group-title="Sport",SKY SPORT TENNIS
 https://geil.to/live/play/78546677
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+#EXTINF:-1 tvg-id="SkySportGolf.it" tvg-name="SKY SPORT GOLF" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/SkySportGolf.it.png" channel="SkySportGolf.it" group-title="Sport",SKY SPORT GOLF
+https://geil.to/live/play/729945219
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="SkySportNBA.it" tvg-name="SKY SPORT NBA" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/SkySportNBA.it.png" channel="SkySportNBA.it" group-title="Sport",SKY SPORT NBA
 https://geil.to/live/play/2711959620
@@ -289,31 +310,37 @@ https://geil.to/live/play/1144128726
 https://geil.to/live/play/2242741766
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="SkyCinemaCollection.it" tvg-name="SKY CINEMA COLLECTION" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/SkyCinemaCollection.it.png" channel="SkyCinemaCollection.it" group-title="Cinema",SKY CINEMA COLLECTION
-https://geil.to/live/play/1759653413
+https://geil.to/live/play/3525837057
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="SkyCinemaComedy.it" tvg-name="SKY CINEMA COMEDY" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/SkyCinemaComedy.it.png" channel="SkyCinemaComedy.it" group-title="Cinema",SKY CINEMA COMEDY
 https://geil.to/live/play/500203271
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
+#EXTINF:-1 tvg-id="SkyCinemaDrama.it" tvg-name="SKY CINEMA DRAMA" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/SkyCinemaDrama.it.png" channel="SkyCinemaDrama.it" group-title="Cinema",SKY CINEMA DRAMA
+https://geil.to/live/play/1235530177
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="SkyCinemaDue.it" tvg-name="SKY CINEMA DUE" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/SkyCinemaDue.it.png" channel="SkyCinemaDue.it" group-title="Cinema",SKY CINEMA DUE
-https://geil.to/live/play/2330574729
+https://geil.to/live/play/1228534500
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="SkyCinemaFamily.it" tvg-name="SKY CINEMA FAMILY" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/SkyCinemaFamily.it.png" channel="SkyCinemaFamily.it" group-title="Cinema",SKY CINEMA FAMILY
-https://geil.to/live/play/3216516117
+https://geil.to/live/play/415795144
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="SkyCinemaRomance.it" tvg-name="SKY CINEMA ROMANCE" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/SkyCinemaRomance.it.png" channel="SkyCinemaRomance.it" group-title="Cinema",SKY CINEMA ROMANCE
-https://geil.to/live/play/1281264885
+https://geil.to/live/play/2890008905
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+#EXTINF:-1 tvg-id="SKY CINEMA STORIES" tvg-name="SKY CINEMA STORIES" channel="SKY CINEMA STORIES" group-title="Cinema",SKY CINEMA STORIES
+https://geil.to/live/play/2451443049
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="SkyCinemaSuspense.it" tvg-name="SKY CINEMA SUSPENSE" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/SkyCinemaSuspense.it.png" channel="SkyCinemaSuspense.it" group-title="Cinema",SKY CINEMA SUSPENSE
 https://geil.to/live/play/3060043751
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="SkyCinemaUno.it" tvg-name="SKY CINEMA UNO" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/SkyCinemaUno.it.png" channel="SkyCinemaUno.it" group-title="Cinema",SKY CINEMA UNO
-https://geil.to/live/play/1759625738
+https://geil.to/live/play/2872151911
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="SkyCinemaUno.it" tvg-name="SKY CINEMA UNO" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/SkyCinemaUno.it.png" channel="SkyCinemaUno.it" group-title="Cinema",SKY CINEMA UNO
-https://geil.to/live/play/2236517134
+https://geil.to/live/play/1699876530
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="SkyArte.it" tvg-name="SKY ARTE" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/SkyArte.it.png" channel="SkyArte.it" group-title="Intrattenimento",SKY ARTE
-https://geil.to/live/play/1806815496
+https://geil.to/live/play/1902695925
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="SkyAtlantic.it" tvg-name="SKY ATLANTIC" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/SkyAtlantic.it.png" channel="SkyAtlantic.it" group-title="Intrattenimento",SKY ATLANTIC
 https://geil.to/live/play/1482866609
@@ -328,13 +355,13 @@ https://geil.to/live/play/1968640789
 https://geil.to/live/play/1492183364
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="SKY PRIMAFILA 10" tvg-name="SKY PRIMAFILA 10" channel="SKY PRIMAFILA 10" group-title="Primafila / PPV",SKY PRIMAFILA 10
-https://geil.to/live/play/4272937805
+https://geil.to/live/play/2268489342
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="SKY PRIMAFILA 12" tvg-name="SKY PRIMAFILA 12" channel="SKY PRIMAFILA 12" group-title="Primafila / PPV",SKY PRIMAFILA 12
 https://geil.to/live/play/2221901869
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
-#EXTINF:-1 tvg-id="SKY PRIMAFILA 14" tvg-name="SKY PRIMAFILA 14" channel="SKY PRIMAFILA 14" group-title="Primafila / PPV",SKY PRIMAFILA 14
-https://geil.to/live/play/187661709
+#EXTINF:-1 tvg-id="SKY PRIMAFILA 13" tvg-name="SKY PRIMAFILA 13" channel="SKY PRIMAFILA 13" group-title="Primafila / PPV",SKY PRIMAFILA 13
+https://geil.to/live/play/3104809373
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="SKY PRIMAFILA 15" tvg-name="SKY PRIMAFILA 15" channel="SKY PRIMAFILA 15" group-title="Primafila / PPV",SKY PRIMAFILA 15
 https://geil.to/live/play/911168573
@@ -342,26 +369,23 @@ https://geil.to/live/play/911168573
 #EXTINF:-1 tvg-id="SKY PRIMAFILA 16" tvg-name="SKY PRIMAFILA 16" channel="SKY PRIMAFILA 16" group-title="Primafila / PPV",SKY PRIMAFILA 16
 https://geil.to/live/play/1911500525
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
-#EXTINF:-1 tvg-id="SKY PRIMAFILA 18" tvg-name="SKY PRIMAFILA 18" channel="SKY PRIMAFILA 18" group-title="Primafila / PPV",SKY PRIMAFILA 18
-https://geil.to/live/play/3470758028
-#EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="SKY PRIMAFILA 2" tvg-name="SKY PRIMAFILA 2" channel="SKY PRIMAFILA 2" group-title="Primafila / PPV",SKY PRIMAFILA 2
 https://geil.to/live/play/525374356
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="SKY PRIMAFILA 3" tvg-name="SKY PRIMAFILA 3" channel="SKY PRIMAFILA 3" group-title="Primafila / PPV",SKY PRIMAFILA 3
-https://geil.to/live/play/153693434
+https://geil.to/live/play/573618724
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="SKY PRIMAFILA 4" tvg-name="SKY PRIMAFILA 4" channel="SKY PRIMAFILA 4" group-title="Primafila / PPV",SKY PRIMAFILA 4
 https://geil.to/live/play/3137990890
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="SKY PRIMAFILA 5" tvg-name="SKY PRIMAFILA 5" channel="SKY PRIMAFILA 5" group-title="Primafila / PPV",SKY PRIMAFILA 5
-https://geil.to/live/play/2255083866
+https://geil.to/live/play/2909818756
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="SKY PRIMAFILA 6" tvg-name="SKY PRIMAFILA 6" channel="SKY PRIMAFILA 6" group-title="Primafila / PPV",SKY PRIMAFILA 6
-https://geil.to/live/play/3251217290
+https://geil.to/live/play/3939513684
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="SKY PRIMAFILA 7" tvg-name="SKY PRIMAFILA 7" channel="SKY PRIMAFILA 7" group-title="Primafila / PPV",SKY PRIMAFILA 7
-https://geil.to/live/play/4238969402
+https://geil.to/live/play/3618643172
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="SKY PRIMAFILA 8" tvg-name="SKY PRIMAFILA 8" channel="SKY PRIMAFILA 8" group-title="Primafila / PPV",SKY PRIMAFILA 8
 https://geil.to/live/play/1440779061
@@ -381,8 +405,14 @@ https://geil.to/live/play/2775802255
 #EXTINF:-1 tvg-id="SkySport24.it" tvg-name="SKY SPORT 24" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/SkySport24.it.png" channel="SkySport24.it" group-title="Sport",SKY SPORT 24
 https://geil.to/live/play/3445562519
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
+#EXTINF:-1 tvg-id="SKY SPORT LEGEND" tvg-name="SKY SPORT LEGEND" channel="SKY SPORT LEGEND" group-title="Sport",SKY SPORT LEGEND
+https://geil.to/live/play/2613300769
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="SkySportMotoGP.it" tvg-name="SKY SPORT MOTO GP" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/SkySportMotoGP.it.png" channel="SkySportMotoGP.it" group-title="Sport",SKY SPORT MOTO GP
 https://geil.to/live/play/2090703806
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+#EXTINF:-1 tvg-id="SKY SPORT SERIE A" tvg-name="SKY SPORT SERIE A" channel="SKY SPORT SERIE A" group-title="Sport",SKY SPORT SERIE A
+https://geil.to/live/play/2077387085
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="SKY SPORTS 24" tvg-name="SKY SPORTS 24" channel="SKY SPORTS 24" group-title="Sport",SKY SPORTS 24
 https://geil.to/live/play/3493607131
@@ -399,11 +429,8 @@ https://geil.to/live/play/608774683
 #EXTINF:-1 tvg-id="ANIMAL PLANET" tvg-name="ANIMAL PLANET" channel="ANIMAL PLANET" group-title="Documentary",ANIMAL PLANET
 https://geil.to/live/play/1908877526
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
-#EXTINF:-1 tvg-id="Blaze.it" tvg-name="BLAZE" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/Blaze.it.png" channel="Blaze.it" group-title="Documentary",BLAZE
-https://geil.to/live/play/2532635659
-#EXTVLCOPT:http-user-agent=okhttp/4.11.0
-#EXTINF:-1 tvg-id="CacciaPesca.it" tvg-name="CACCIA E PESCA" channel="CacciaPesca.it" group-title="Documentary",CACCIA E PESCA
-https://geil.to/live/play/3639213638
+#EXTINF:-1 tvg-id="CACCIA" tvg-name="CACCIA" channel="CACCIA" group-title="Documentary",CACCIA
+https://geil.to/live/play/1692155417
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="DiscoveryChannel.it" tvg-name="DISCOVERY CHANNEL" channel="DiscoveryChannel.it" group-title="Documentary",DISCOVERY CHANNEL
 https://geil.to/live/play/3554841914
@@ -423,11 +450,8 @@ https://geil.to/live/play/179844839
 #EXTINF:-1 tvg-id="NatGeoWild.it" tvg-name="NAT GEO WILD" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/NatGeoWild.it.png" channel="NatGeoWild.it" group-title="Documentary",NAT GEO WILD
 https://geil.to/live/play/3229664409
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
-#EXTINF:-1 tvg-id="PescaCaccia.it" tvg-name="PESCA E CACCIA" channel="PescaCaccia.it" group-title="Documentary",PESCA E CACCIA
-https://geil.to/live/play/3124512993
-#EXTVLCOPT:http-user-agent=okhttp/4.11.0
-#EXTINF:-1 tvg-id="Blaze.it" tvg-name="BLAZE" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/Blaze.it.png" channel="Blaze.it" group-title="Intrattenimento",BLAZE
-https://geil.to/live/play/2532635659
+#EXTINF:-1 tvg-id="PESCA" tvg-name="PESCA" channel="PESCA" group-title="Documentary",PESCA
+https://geil.to/live/play/714472867
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="ComedyCentral.it" tvg-name="COMEDY CENTRAL" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/ComedyCentral.it.png" channel="ComedyCentral.it" group-title="Intrattenimento",COMEDY CENTRAL
 https://geil.to/live/play/433893159
@@ -438,23 +462,29 @@ https://geil.to/live/play/563160609
 #EXTINF:-1 tvg-id="BabyTV.it" tvg-name="BABY TV" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/BabyTV.it.png" channel="BabyTV.it" group-title="Kids",BABY TV
 https://geil.to/live/play/2265727942
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
-#EXTINF:-1 tvg-id="CartoonNetwork.it" tvg-name="CARTOON NETWORK" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/CartoonNetwork.it.png" channel="CartoonNetwork.it" group-title="Kids",CARTOON NETWORK
-https://geil.to/live/play/1289777017
+#EXTINF:-1 tvg-id="Boomerang.it" tvg-name="BOOMERANG" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/Boomerang.it.png" channel="Boomerang.it" group-title="Kids",BOOMERANG
+https://geil.to/live/play/2705627802
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
-#EXTINF:-1 tvg-id="DeAKids.it" tvg-name="DEAKIDS" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/DeAKids.it.png" channel="DeAKids.it" group-title="Kids",DEAKIDS
-https://geil.to/live/play/3650430578
+#EXTINF:-1 tvg-id="CartoonNetwork.it" tvg-name="CARTOON NETWORK" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/CartoonNetwork.it.png" channel="CartoonNetwork.it" group-title="Kids",CARTOON NETWORK
+https://geil.to/live/play/1744435623
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="IUNIOR TV" tvg-name="IUNIOR TV" channel="IUNIOR TV" group-title="Kids",IUNIOR TV
-https://geil.to/live/play/803540254
+https://geil.to/live/play/4096393677
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+#EXTINF:-1 tvg-id="NICK JR" tvg-name="NICK JR" channel="NICK JR" group-title="Kids",NICK JR
+https://geil.to/live/play/380958472
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="Nickelodeon.it" tvg-name="NICKELODEON" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/Nickelodeon.it.png" channel="Nickelodeon.it" group-title="Kids",NICKELODEON
-https://geil.to/live/play/3039389215
+https://geil.to/live/play/3073192195
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="CANALE 21 LAZIO" tvg-name="CANALE 21 LAZIO" channel="CANALE 21 LAZIO" group-title="Locali",CANALE 21 LAZIO
-https://geil.to/live/play/3674488455
+https://geil.to/live/play/4028475481
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="RETE 8" tvg-name="RETE 8" channel="RETE 8" group-title="Locali",RETE 8
 https://geil.to/live/play/1070290151
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+#EXTINF:-1 tvg-id="RTTR" tvg-name="RTTR" channel="RTTR" group-title="Locali",RTTR
+https://geil.to/live/play/3799362189
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="RTTR TV" tvg-name="RTTR TV" channel="RTTR TV" group-title="Locali",RTTR TV
 https://geil.to/live/play/1791879692
@@ -474,17 +504,32 @@ https://geil.to/live/play/1670818396
 #EXTINF:-1 tvg-id="TELEPACE TRENTO" tvg-name="TELEPACE TRENTO" channel="TELEPACE TRENTO" group-title="Locali",TELEPACE TRENTO
 https://geil.to/live/play/1794299695
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
+#EXTINF:-1 tvg-id="TopCalcio24.it" tvg-name="TOP CALCIO 24" channel="TopCalcio24.it" group-title="Locali",TOP CALCIO 24
+https://geil.to/live/play/3835549326
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="TVA VICENZA" tvg-name="TVA VICENZA" channel="TVA VICENZA" group-title="Locali",TVA VICENZA
 https://geil.to/live/play/3071392662
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+#EXTINF:-1 tvg-id="VIDEOLINA" tvg-name="VIDEOLINA" channel="VIDEOLINA" group-title="Locali",VIDEOLINA
+https://geil.to/live/play/1249978054
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+#EXTINF:-1 tvg-id="CLASSICA" tvg-name="CLASSICA" channel="CLASSICA" group-title="Music",CLASSICA
+https://geil.to/live/play/64060922
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="DeejayTV.it" tvg-name="DEEJAY TV" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/DeejayTV.it.png" channel="DeejayTV.it" group-title="Music",DEEJAY TV
 https://geil.to/live/play/3802167244
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="KISS KISS" tvg-name="KISS KISS" channel="KISS KISS" group-title="Music",KISS KISS
-https://geil.to/live/play/3815726749
+https://geil.to/live/play/950030926
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+#EXTINF:-1 tvg-id="KISS KISS" tvg-name="KISS KISS" channel="KISS KISS" group-title="Music",KISS KISS
+https://geil.to/live/play/1370869299
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="KISS KISS NAPOLI" tvg-name="KISS KISS NAPOLI" channel="KISS KISS NAPOLI" group-title="Music",KISS KISS NAPOLI
 https://geil.to/live/play/3027903278
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+#EXTINF:-1 tvg-id="M2O" tvg-name="M2O" channel="M2O" group-title="Music",M2O
+https://geil.to/live/play/215827632
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="M2O TV" tvg-name="M2O TV" channel="M2O TV" group-title="Music",M2O TV
 https://geil.to/live/play/1278984600
@@ -510,14 +555,11 @@ https://geil.to/live/play/2627662768
 #EXTINF:-1 tvg-id="RDS SOCIAL" tvg-name="RDS SOCIAL" channel="RDS SOCIAL" group-title="Music",RDS SOCIAL
 https://geil.to/live/play/4031388312
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
-#EXTINF:-1 tvg-id="RMC 101" tvg-name="RMC 101" channel="RMC 101" group-title="Music",RMC 101
-https://geil.to/live/play/2209352147
+#EXTINF:-1 tvg-id="RDS SOCIAL TV" tvg-name="RDS SOCIAL TV" channel="RDS SOCIAL TV" group-title="Music",RDS SOCIAL TV
+https://geil.to/live/play/3656080408
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="BLOOMBERG TV" tvg-name="BLOOMBERG TV" channel="BLOOMBERG TV" group-title="News",BLOOMBERG TV
 https://geil.to/live/play/116299718
-#EXTVLCOPT:http-user-agent=okhttp/4.11.0
-#EXTINF:-1 tvg-id="BLOOMBERG TV" tvg-name="BLOOMBERG TV" channel="BLOOMBERG TV" group-title="News",BLOOMBERG TV
-https://geil.to/live/play/3911047486
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="BLOOMBERG TV EMEA LIVE EVENT" tvg-name="BLOOMBERG TV EMEA LIVE EVENT" channel="BLOOMBERG TV EMEA LIVE EVENT" group-title="News",BLOOMBERG TV EMEA LIVE EVENT
 https://geil.to/live/play/2530106969
@@ -529,28 +571,22 @@ https://geil.to/live/play/490955579
 https://geil.to/live/play/2179686828
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="TG NORBA 24" tvg-name="TG NORBA 24" channel="TG NORBA 24" group-title="News",TG NORBA 24
-https://geil.to/live/play/3379729817
+https://geil.to/live/play/3413557893
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
-#EXTINF:-1 tvg-id="51 RADIO TV" tvg-name="51 RADIO TV" channel="51 RADIO TV" group-title="Other",51 RADIO TV
-https://geil.to/live/play/4216245552
+#EXTINF:-1 tvg-id="12 TV PARMA" tvg-name="12 TV PARMA" channel="12 TV PARMA" group-title="Other",12 TV PARMA
+https://geil.to/live/play/631792369
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="7 GOLD" tvg-name="7 GOLD" channel="7 GOLD" group-title="Other",7 GOLD
 https://geil.to/live/play/195163217
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
-#EXTINF:-1 tvg-id="AB" tvg-name="AB" channel="AB" group-title="Other",AB
-https://geil.to/live/play/1491139076
-#EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="ALICE" tvg-name="ALICE" channel="ALICE" group-title="Other",ALICE
-https://geil.to/live/play/3312954721
+https://geil.to/live/play/3092239866
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="ALTO ADIGE TV" tvg-name="ALTO ADIGE TV" channel="ALTO ADIGE TV" group-title="Other",ALTO ADIGE TV
-https://geil.to/live/play/68845853
+https://geil.to/live/play/3066383415
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="ANTENNA 2" tvg-name="ANTENNA 2" channel="ANTENNA 2" group-title="Other",ANTENNA 2
 https://geil.to/live/play/1751715519
-#EXTVLCOPT:http-user-agent=okhttp/4.11.0
-#EXTINF:-1 tvg-id="ANTENNA SUD" tvg-name="ANTENNA SUD" channel="ANTENNA SUD" group-title="Other",ANTENNA SUD
-https://geil.to/live/play/4084059868
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="ARABI TV" tvg-name="ARABI TV" channel="ARABI TV" group-title="Other",ARABI TV
 https://geil.to/live/play/2543257598
@@ -561,20 +597,23 @@ https://geil.to/live/play/1792428355
 #EXTINF:-1 tvg-id="AURORA ARTE" tvg-name="AURORA ARTE" channel="AURORA ARTE" group-title="Other",AURORA ARTE
 https://geil.to/live/play/3234095135
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
-#EXTINF:-1 tvg-id="AVENGERS GRIMM CHANNEL" tvg-name="AVENGERS GRIMM CHANNEL" channel="AVENGERS GRIMM CHANNEL" group-title="Other",AVENGERS GRIMM CHANNEL
-https://geil.to/live/play/1506307932
-#EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="BBC SERIES" tvg-name="BBC SERIES" channel="BBC SERIES" group-title="Other",BBC SERIES
 https://geil.to/live/play/1640233647
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+#EXTINF:-1 tvg-id="BBC TOP GEAR ITALY" tvg-name="BBC TOP GEAR ITALY" channel="BBC TOP GEAR ITALY" group-title="Other",BBC TOP GEAR ITALY
+https://geil.to/live/play/2330946937
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="BELLLA MONELLA TV" tvg-name="BELLLA MONELLA TV" channel="BELLLA MONELLA TV" group-title="Other",BELLLA MONELLA TV
 https://geil.to/live/play/161144675
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
-#EXTINF:-1 tvg-id="BYOBLU" tvg-name="BYOBLU" channel="BYOBLU" group-title="Other",BYOBLU
-https://geil.to/live/play/3607765638
+#EXTINF:-1 tvg-id="CAFE 24" tvg-name="CAFE 24" channel="CAFE 24" group-title="Other",CAFE 24
+https://geil.to/live/play/1625923783
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="CAFE TV 24" tvg-name="CAFE TV 24" channel="CAFE TV 24" group-title="Other",CAFE TV 24
 https://geil.to/live/play/4268413992
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+#EXTINF:-1 tvg-id="CANALE 122" tvg-name="CANALE 122" channel="CANALE 122" group-title="Other",CANALE 122
+https://geil.to/live/play/466718273
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="CANALE 2" tvg-name="CANALE 2" channel="CANALE 2" group-title="Other",CANALE 2
 https://geil.to/live/play/3914444703
@@ -583,16 +622,13 @@ https://geil.to/live/play/3914444703
 https://geil.to/live/play/1251695137
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="CANALE 7" tvg-name="CANALE 7" channel="CANALE 7" group-title="Other",CANALE 7
-https://geil.to/live/play/996680722
+https://geil.to/live/play/565256431
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="CANALE 8" tvg-name="CANALE 8" channel="CANALE 8" group-title="Other",CANALE 8
 https://geil.to/live/play/3107500995
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="CANALE 88 MADEINBO" tvg-name="CANALE 88 MADEINBO" channel="CANALE 88 MADEINBO" group-title="Other",CANALE 88 MADEINBO
 https://geil.to/live/play/888430169
-#EXTVLCOPT:http-user-agent=okhttp/4.11.0
-#EXTINF:-1 tvg-id="CASA ITALIA 53" tvg-name="CASA ITALIA 53" channel="CASA ITALIA 53" group-title="Other",CASA ITALIA 53
-https://geil.to/live/play/3041825455
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="CG ENTERTAINMENT" tvg-name="CG ENTERTAINMENT" channel="CG ENTERTAINMENT" group-title="Other",CG ENTERTAINMENT
 https://geil.to/live/play/3881151331
@@ -613,7 +649,13 @@ https://geil.to/live/play/2042792269
 https://geil.to/live/play/590125569
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="ENTELLA TV" tvg-name="ENTELLA TV" channel="ENTELLA TV" group-title="Other",ENTELLA TV
-https://geil.to/live/play/1444531463
+https://geil.to/live/play/1371658771
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+#EXTINF:-1 tvg-id="EQU TV" tvg-name="EQU TV" channel="EQU TV" group-title="Other",EQU TV
+https://geil.to/live/play/2818586668
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+#EXTINF:-1 tvg-id="ESPANSIONE TV" tvg-name="ESPANSIONE TV" channel="ESPANSIONE TV" group-title="Other",ESPANSIONE TV
+https://geil.to/live/play/539484419
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="ESPERIA TV 18" tvg-name="ESPERIA TV 18" channel="ESPERIA TV 18" group-title="Other",ESPERIA TV 18
 https://geil.to/live/play/1812508372
@@ -624,29 +666,23 @@ https://geil.to/live/play/3569731325
 #EXTINF:-1 tvg-id="EURO TV" tvg-name="EURO TV" channel="EURO TV" group-title="Other",EURO TV
 https://geil.to/live/play/2523270410
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
+#EXTINF:-1 tvg-id="EXTRA TV" tvg-name="EXTRA TV" channel="EXTRA TV" group-title="Other",EXTRA TV
+https://geil.to/live/play/3365697389
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="FAILARMY" tvg-name="FAILARMY" channel="FAILARMY" group-title="Other",FAILARMY
 https://geil.to/live/play/458018069
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="FANO TV" tvg-name="FANO TV" channel="FANO TV" group-title="Other",FANO TV
 https://geil.to/live/play/1798700028
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
-#EXTINF:-1 tvg-id="FASHIONTV" tvg-name="FASHIONTV" channel="FASHIONTV" group-title="Other",FASHIONTV
-https://geil.to/live/play/3255207570
-#EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="FM" tvg-name="FM" channel="FM" group-title="Other",FM
 https://geil.to/live/play/651388134
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
+#EXTINF:-1 tvg-id="FM ITALIA TV" tvg-name="FM ITALIA TV" channel="FM ITALIA TV" group-title="Other",FM ITALIA TV
+https://geil.to/live/play/32417864
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="GAMBERO ROSSO" tvg-name="GAMBERO ROSSO" channel="GAMBERO ROSSO" group-title="Other",GAMBERO ROSSO
 https://geil.to/live/play/2373121667
-#EXTVLCOPT:http-user-agent=okhttp/4.11.0
-#EXTINF:-1 tvg-id="GLOBUS TELEVISION" tvg-name="GLOBUS TELEVISION" channel="GLOBUS TELEVISION" group-title="Other",GLOBUS TELEVISION
-https://geil.to/live/play/2116902817
-#EXTVLCOPT:http-user-agent=okhttp/4.11.0
-#EXTINF:-1 tvg-id="GOLD TV" tvg-name="GOLD TV" channel="GOLD TV" group-title="Other",GOLD TV
-https://geil.to/live/play/2854396316
-#EXTVLCOPT:http-user-agent=okhttp/4.11.0
-#EXTINF:-1 tvg-id="GRANDE FRATELLO" tvg-name="GRANDE FRATELLO" channel="GRANDE FRATELLO" group-title="Other",GRANDE FRATELLO
-https://geil.to/live/play/1300189057
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="GRANDUCATO" tvg-name="GRANDUCATO" channel="GRANDUCATO" group-title="Other",GRANDUCATO
 https://geil.to/live/play/942153014
@@ -658,7 +694,7 @@ https://geil.to/live/play/2392139008
 https://geil.to/live/play/1200985239
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="ITALIAN FISHING TV" tvg-name="ITALIAN FISHING TV" channel="ITALIAN FISHING TV" group-title="Other",ITALIAN FISHING TV
-https://geil.to/live/play/4235410936
+https://geil.to/live/play/477083716
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="LA 7 CINEMA" tvg-name="LA 7 CINEMA" channel="LA 7 CINEMA" group-title="Other",LA 7 CINEMA
 https://geil.to/live/play/1128388142
@@ -666,14 +702,17 @@ https://geil.to/live/play/1128388142
 #EXTINF:-1 tvg-id="LA C ONAIR" tvg-name="LA C ONAIR" channel="LA C ONAIR" group-title="Other",LA C ONAIR
 https://geil.to/live/play/1533131501
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
+#EXTINF:-1 tvg-id="LA C TV" tvg-name="LA C TV" channel="LA C TV" group-title="Other",LA C TV
+https://geil.to/live/play/660106690
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+#EXTINF:-1 tvg-id="LA TR3" tvg-name="LA TR3" channel="LA TR3" group-title="Other",LA TR3
+https://geil.to/live/play/2210996603
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="LA TR3 MARSALA" tvg-name="LA TR3 MARSALA" channel="LA TR3 MARSALA" group-title="Other",LA TR3 MARSALA
 https://geil.to/live/play/3227373886
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="LAC NEWS 24" tvg-name="LAC NEWS 24" channel="LAC NEWS 24" group-title="Other",LAC NEWS 24
 https://geil.to/live/play/372287300
-#EXTVLCOPT:http-user-agent=okhttp/4.11.0
-#EXTINF:-1 tvg-id="LazioStyleCh.it" tvg-name="LAZIO STYLE CHANNEL" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/LazioStyleCh.it.png" channel="LazioStyleCh.it" group-title="Other",LAZIO STYLE CHANNEL
-https://geil.to/live/play/205734525
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="LE CRONACHE TV" tvg-name="LE CRONACHE TV" channel="LE CRONACHE TV" group-title="Other",LE CRONACHE TV
 https://geil.to/live/play/273293889
@@ -690,26 +729,35 @@ https://geil.to/live/play/3935279354
 #EXTINF:-1 tvg-id="NAUTICAL" tvg-name="NAUTICAL" channel="NAUTICAL" group-title="Other",NAUTICAL
 https://geil.to/live/play/4198788770
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
+#EXTINF:-1 tvg-id="NET TV" tvg-name="NET TV" channel="NET TV" group-title="Other",NET TV
+https://geil.to/live/play/304085498
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+#EXTINF:-1 tvg-id="OL3 RADIO" tvg-name="OL3 RADIO" channel="OL3 RADIO" group-title="Other",OL3 RADIO
+https://geil.to/live/play/68102734
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="ONDA NOVARA TV" tvg-name="ONDA NOVARA TV" channel="ONDA NOVARA TV" group-title="Other",ONDA NOVARA TV
 https://geil.to/live/play/2032058058
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="ONDA TV" tvg-name="ONDA TV" channel="ONDA TV" group-title="Other",ONDA TV
-https://geil.to/live/play/203130779
+https://geil.to/live/play/1641481816
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="ORLER TV" tvg-name="ORLER TV" channel="ORLER TV" group-title="Other",ORLER TV
-https://geil.to/live/play/3559987993
+https://geil.to/live/play/3471319012
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="PADRE PIO TV" tvg-name="PADRE PIO TV" channel="PADRE PIO TV" group-title="Other",PADRE PIO TV
-https://geil.to/live/play/355981260
+https://geil.to/live/play/435016866
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+#EXTINF:-1 tvg-id="PAROLE DI VITA" tvg-name="PAROLE DI VITA" channel="PAROLE DI VITA" group-title="Other",PAROLE DI VITA
+https://geil.to/live/play/1727695336
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="PEER TV ALTO ADIGE" tvg-name="PEER TV ALTO ADIGE" channel="PEER TV ALTO ADIGE" group-title="Other",PEER TV ALTO ADIGE
 https://geil.to/live/play/1789522005
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
+#EXTINF:-1 tvg-id="PEOPLE ARE AWESOME" tvg-name="PEOPLE ARE AWESOME" channel="PEOPLE ARE AWESOME" group-title="Other",PEOPLE ARE AWESOME
+https://geil.to/live/play/1087345241
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="PRIMO CANALE" tvg-name="PRIMO CANALE" channel="PRIMO CANALE" group-title="Other",PRIMO CANALE
 https://geil.to/live/play/3497884599
-#EXTVLCOPT:http-user-agent=okhttp/4.11.0
-#EXTINF:-1 tvg-id="QUADRIFOGLIO TV" tvg-name="QUADRIFOGLIO TV" channel="QUADRIFOGLIO TV" group-title="Other",QUADRIFOGLIO TV
-https://geil.to/live/play/2178753297
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="RADIO 101" tvg-name="RADIO 101" channel="RADIO 101" group-title="Other",RADIO 101
 https://geil.to/live/play/3724439861
@@ -735,6 +783,9 @@ https://geil.to/live/play/2094391406
 #EXTINF:-1 tvg-id="RADIO STUDIO DELTA TV" tvg-name="RADIO STUDIO DELTA TV" channel="RADIO STUDIO DELTA TV" group-title="Other",RADIO STUDIO DELTA TV
 https://geil.to/live/play/3921927915
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
+#EXTINF:-1 tvg-id="RAKUTEN ACTION MOVIES" tvg-name="RAKUTEN ACTION MOVIES" channel="RAKUTEN ACTION MOVIES" group-title="Other",RAKUTEN ACTION MOVIES
+https://geil.to/live/play/3064811192
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="RAKUTEN COMEDY MOVIES" tvg-name="RAKUTEN COMEDY MOVIES" channel="RAKUTEN COMEDY MOVIES" group-title="Other",RAKUTEN COMEDY MOVIES
 https://geil.to/live/play/1109372778
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
@@ -744,17 +795,29 @@ https://geil.to/live/play/2528607377
 #EXTINF:-1 tvg-id="RAKUTEN TV DRAMA MOVIES ITALY" tvg-name="RAKUTEN TV DRAMA MOVIES ITALY" channel="RAKUTEN TV DRAMA MOVIES ITALY" group-title="Other",RAKUTEN TV DRAMA MOVIES ITALY
 https://geil.to/live/play/3709565277
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
+#EXTINF:-1 tvg-id="RAKUTEN TV FAMILY MOVIES ITALY" tvg-name="RAKUTEN TV FAMILY MOVIES ITALY" channel="RAKUTEN TV FAMILY MOVIES ITALY" group-title="Other",RAKUTEN TV FAMILY MOVIES ITALY
+https://geil.to/live/play/3789878889
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="RAKUTEN TV TOP MOVIES ITALY" tvg-name="RAKUTEN TV TOP MOVIES ITALY" channel="RAKUTEN TV TOP MOVIES ITALY" group-title="Other",RAKUTEN TV TOP MOVIES ITALY
 https://geil.to/live/play/2181370916
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+#EXTINF:-1 tvg-id="REGGIO TV" tvg-name="REGGIO TV" channel="REGGIO TV" group-title="Other",REGGIO TV
+https://geil.to/live/play/2165549789
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+#EXTINF:-1 tvg-id="REI TV" tvg-name="REI TV" channel="REI TV" group-title="Other",REI TV
+https://geil.to/live/play/3075118500
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="RETE ORO" tvg-name="RETE ORO" channel="RETE ORO" group-title="Other",RETE ORO
 https://geil.to/live/play/3708836688
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
-#EXTINF:-1 tvg-id="RETE TV" tvg-name="RETE TV" channel="RETE TV" group-title="Other",RETE TV
-https://geil.to/live/play/4131055018
+#EXTINF:-1 tvg-id="RETE SOLE" tvg-name="RETE SOLE" channel="RETE SOLE" group-title="Other",RETE SOLE
+https://geil.to/live/play/3692927513
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
-#EXTINF:-1 tvg-id="RTM" tvg-name="RTM" channel="RTM" group-title="Other",RTM
-https://geil.to/live/play/958797744
+#EXTINF:-1 tvg-id="RETE TV" tvg-name="RETE TV" channel="RETE TV" group-title="Other",RETE TV
+https://geil.to/live/play/904571079
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+#EXTINF:-1 tvg-id="RETEBIELLA TV" tvg-name="RETEBIELLA TV" channel="RETEBIELLA TV" group-title="Other",RETEBIELLA TV
+https://geil.to/live/play/109447913
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="RTP" tvg-name="RTP" channel="RTP" group-title="Other",RTP
 https://geil.to/live/play/4136045815
@@ -764,9 +827,6 @@ https://geil.to/live/play/2343767125
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="SPORT" tvg-name="SPORT" channel="SPORT" group-title="Other",SPORT
 https://geil.to/live/play/2881739927
-#EXTVLCOPT:http-user-agent=okhttp/4.11.0
-#EXTINF:-1 tvg-id="ST EUROPE CHANNEL" tvg-name="ST EUROPE CHANNEL" channel="ST EUROPE CHANNEL" group-title="Other",ST EUROPE CHANNEL
-https://geil.to/live/play/2356295928
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="STAR LIFE" tvg-name="STAR LIFE" channel="STAR LIFE" group-title="Other",STAR LIFE
 https://geil.to/live/play/3946128844
@@ -781,16 +841,13 @@ https://geil.to/live/play/2061826034
 https://geil.to/live/play/3531610572
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="TELE ABRUZZO" tvg-name="TELE ABRUZZO" channel="TELE ABRUZZO" group-title="Other",TELE ABRUZZO
-https://geil.to/live/play/1668393582
+https://geil.to/live/play/1873520896
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="TELE CHIARA" tvg-name="TELE CHIARA" channel="TELE CHIARA" group-title="Other",TELE CHIARA
-https://geil.to/live/play/2521825076
+https://geil.to/live/play/2487986216
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="TELE FRIULI" tvg-name="TELE FRIULI" channel="TELE FRIULI" group-title="Other",TELE FRIULI
 https://geil.to/live/play/3551882344
-#EXTVLCOPT:http-user-agent=okhttp/4.11.0
-#EXTINF:-1 tvg-id="TELE LIGURIA SUD" tvg-name="TELE LIGURIA SUD" channel="TELE LIGURIA SUD" group-title="Other",TELE LIGURIA SUD
-https://geil.to/live/play/874797181
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="TELE MANTOVA" tvg-name="TELE MANTOVA" channel="TELE MANTOVA" group-title="Other",TELE MANTOVA
 https://geil.to/live/play/4123851852
@@ -804,17 +861,20 @@ https://geil.to/live/play/2314613216
 #EXTINF:-1 tvg-id="TELE TUBBIES" tvg-name="TELE TUBBIES" channel="TELE TUBBIES" group-title="Other",TELE TUBBIES
 https://geil.to/live/play/2925555141
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
+#EXTINF:-1 tvg-id="TELE TUSCIASABINA 2000" tvg-name="TELE TUSCIASABINA 2000" channel="TELE TUSCIASABINA 2000" group-title="Other",TELE TUSCIASABINA 2000
+https://geil.to/live/play/545707096
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="TELE VISA" tvg-name="TELE VISA" channel="TELE VISA" group-title="Other",TELE VISA
 https://geil.to/live/play/2670870857
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="TELEARTE" tvg-name="TELEARTE" channel="TELEARTE" group-title="Other",TELEARTE
 https://geil.to/live/play/2586615238
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
-#EXTINF:-1 tvg-id="TELEBARI" tvg-name="TELEBARI" channel="TELEBARI" group-title="Other",TELEBARI
-https://geil.to/live/play/1362891370
-#EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="TELEBELLUNO" tvg-name="TELEBELLUNO" channel="TELEBELLUNO" group-title="Other",TELEBELLUNO
 https://geil.to/live/play/3696520354
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+#EXTINF:-1 tvg-id="TELEFOGGIA" tvg-name="TELEFOGGIA" channel="TELEFOGGIA" group-title="Other",TELEFOGGIA
+https://geil.to/live/play/2365107871
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="TELEMIA" tvg-name="TELEMIA" channel="TELEMIA" group-title="Other",TELEMIA
 https://geil.to/live/play/3243762931
@@ -828,14 +888,17 @@ https://geil.to/live/play/2923215049
 #EXTINF:-1 tvg-id="TELEQUATTRO" tvg-name="TELEQUATTRO" channel="TELEQUATTRO" group-title="Other",TELEQUATTRO
 https://geil.to/live/play/1083984669
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
-#EXTINF:-1 tvg-id="TELEROMAGNA" tvg-name="TELEROMAGNA" channel="TELEROMAGNA" group-title="Other",TELEROMAGNA
-https://geil.to/live/play/2794392244
+#EXTINF:-1 tvg-id="TELERAMA" tvg-name="TELERAMA" channel="TELERAMA" group-title="Other",TELERAMA
+https://geil.to/live/play/4017608910
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="TELESPAZIO TV" tvg-name="TELESPAZIO TV" channel="TELESPAZIO TV" group-title="Other",TELESPAZIO TV
 https://geil.to/live/play/386765643
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="TRG MEDIA" tvg-name="TRG MEDIA" channel="TRG MEDIA" group-title="Other",TRG MEDIA
 https://geil.to/live/play/3020951967
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+#EXTINF:-1 tvg-id="TRSPORT" tvg-name="TRSPORT" channel="TRSPORT" group-title="Other",TRSPORT
+https://geil.to/live/play/361314062
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="TV EUROPE" tvg-name="TV EUROPE" channel="TV EUROPE" group-title="Other",TV EUROPE
 https://geil.to/live/play/2428507022
@@ -844,13 +907,16 @@ https://geil.to/live/play/2428507022
 https://geil.to/live/play/582038569
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="TV QUI" tvg-name="TV QUI" channel="TV QUI" group-title="Other",TV QUI
+https://geil.to/live/play/2202937518
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+#EXTINF:-1 tvg-id="TV QUI" tvg-name="TV QUI" channel="TV QUI" group-title="Other",TV QUI
 https://geil.to/live/play/3845119578
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
-#EXTINF:-1 tvg-id="TV RETE 7" tvg-name="TV RETE 7" channel="TV RETE 7" group-title="Other",TV RETE 7
-https://geil.to/live/play/4290207480
+#EXTINF:-1 tvg-id="TVRS" tvg-name="TVRS" channel="TVRS" group-title="Other",TVRS
+https://geil.to/live/play/1488746638
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="UMBRIA TV" tvg-name="UMBRIA TV" channel="UMBRIA TV" group-title="Other",UMBRIA TV
-https://geil.to/live/play/2230919796
+https://geil.to/live/play/1597386407
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="UNINETTUNO" tvg-name="UNINETTUNO" channel="UNINETTUNO" group-title="Other",UNINETTUNO
 https://geil.to/live/play/797328723
@@ -861,17 +927,26 @@ https://geil.to/live/play/3731369487
 #EXTINF:-1 tvg-id="UNIRESAT" tvg-name="UNIRESAT" channel="UNIRESAT" group-title="Other",UNIRESAT
 https://geil.to/live/play/979345080
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
-#EXTINF:-1 tvg-id="VCO AZZURRA TV" tvg-name="VCO AZZURRA TV" channel="VCO AZZURRA TV" group-title="Other",VCO AZZURRA TV
-https://geil.to/live/play/2070070755
+#EXTINF:-1 tvg-id="VIDEO NOVARA" tvg-name="VIDEO NOVARA" channel="VIDEO NOVARA" group-title="Other",VIDEO NOVARA
+https://geil.to/live/play/2791781421
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
-#EXTINF:-1 tvg-id="YUGIOH ITALY" tvg-name="YUGIOH ITALY" channel="YUGIOH ITALY" group-title="Other",YUGIOH ITALY
-https://geil.to/live/play/2849811027
+#EXTINF:-1 tvg-id="VIDEOTOLENTINO" tvg-name="VIDEOTOLENTINO" channel="VIDEOTOLENTINO" group-title="Other",VIDEOTOLENTINO
+https://geil.to/live/play/2015312510
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
-#EXTINF:-1 tvg-id="CacciaPesca.it" tvg-name="CACCIA E PESCA" channel="CacciaPesca.it" group-title="Sport",CACCIA E PESCA
-https://geil.to/live/play/3639213638
+#EXTINF:-1 tvg-id="BIANCONERA JUVENTUS TV" tvg-name="BIANCONERA JUVENTUS TV" channel="BIANCONERA JUVENTUS TV" group-title="Sport",BIANCONERA JUVENTUS TV
+https://geil.to/live/play/829225574
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+#EXTINF:-1 tvg-id="CACCIA" tvg-name="CACCIA" channel="CACCIA" group-title="Sport",CACCIA
+https://geil.to/live/play/1692155417
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="DISCOVERY MOTOR TREND" tvg-name="DISCOVERY MOTOR TREND" channel="DISCOVERY MOTOR TREND" group-title="Sport",DISCOVERY MOTOR TREND
 https://geil.to/live/play/97773955
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+#EXTINF:-1 tvg-id="EUROSPORT 4" tvg-name="EUROSPORT 4" channel="EUROSPORT 4" group-title="Sport",EUROSPORT 4
+https://geil.to/live/play/1668185301
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+#EXTINF:-1 tvg-id="EUROSPORT 6" tvg-name="EUROSPORT 6" channel="EUROSPORT 6" group-title="Sport",EUROSPORT 6
+https://geil.to/live/play/3421031748
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="MilanTV.it" tvg-name="MILAN TV" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/MilanTV.it.png" channel="MilanTV.it" group-title="Sport",MILAN TV
 https://geil.to/live/play/3657217948
@@ -879,17 +954,23 @@ https://geil.to/live/play/3657217948
 #EXTINF:-1 tvg-id="MotorTrend.it" tvg-name="MOTOR TREND" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/MotorTrend.it.png" channel="MotorTrend.it" group-title="Sport",MOTOR TREND
 https://geil.to/live/play/3445330307
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
-#EXTINF:-1 tvg-id="PescaCaccia.it" tvg-name="PESCA E CACCIA" channel="PescaCaccia.it" group-title="Sport",PESCA E CACCIA
-https://geil.to/live/play/3124512993
+#EXTINF:-1 tvg-id="PESCA" tvg-name="PESCA" channel="PESCA" group-title="Sport",PESCA
+https://geil.to/live/play/714472867
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="SPORT ITALIA SOLO CALCIO" tvg-name="SPORT ITALIA SOLO CALCIO" channel="SPORT ITALIA SOLO CALCIO" group-title="Sport",SPORT ITALIA SOLO CALCIO
 https://geil.to/live/play/830949486
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+#EXTINF:-1 tvg-id="Sportitalia.it" tvg-name="SPORTITALIA" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/Sportitalia.it.png" channel="Sportitalia.it" group-title="Sport",SPORTITALIA
+https://geil.to/live/play/3342849313
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="SuperTennis.it" tvg-name="SUPER TENNIS" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/SuperTennis.it.png" channel="SuperTennis.it" group-title="Sport",SUPER TENNIS
 https://geil.to/live/play/558282118
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="SuperTennis.it" tvg-name="SUPER TENNIS" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/SuperTennis.it.png" channel="SuperTennis.it" group-title="Sport",SUPER TENNIS
 https://geil.to/live/play/3009377513
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+#EXTINF:-1 tvg-id="TopCalcio24.it" tvg-name="TOP CALCIO 24" channel="TopCalcio24.it" group-title="Sport",TOP CALCIO 24
+https://geil.to/live/play/3835549326
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="51 CUSANO ITALIA TV" tvg-name="51 CUSANO ITALIA TV" channel="51 CUSANO ITALIA TV" group-title="TV Sat",51 CUSANO ITALIA TV
 https://geil.to/live/play/4124613557
@@ -909,11 +990,14 @@ https://geil.to/live/play/4248997029
 #EXTINF:-1 tvg-id="MotorTrend.it" tvg-name="MOTOR TREND" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/MotorTrend.it.png" channel="MotorTrend.it" group-title="TV Sat",MOTOR TREND
 https://geil.to/live/play/3445330307
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
+#EXTINF:-1 tvg-id="QVC.it" tvg-name="QVC" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/QVC.it.png" channel="QVC.it" group-title="TV Sat",QVC
+https://geil.to/live/play/1232565681
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="RaiScuola.it" tvg-name="RAI SCUOLA" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/RaiScuola.it.png" channel="RaiScuola.it" group-title="TV Sat",RAI SCUOLA
-https://geil.to/live/play/2007798511
+https://geil.to/live/play/1886684667
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="SENATO TV" tvg-name="SENATO TV" channel="SENATO TV" group-title="TV Sat",SENATO TV
-https://geil.to/live/play/2895549551
+https://geil.to/live/play/2002360508
 #EXTVLCOPT:http-user-agent=okhttp/4.11.0
 #EXTINF:-1 tvg-id="Mediaset27Twentyseven.it" tvg-name="TWENTYSEVEN" tvg-logo="https://raw.githubusercontent.com/mattiapergola/vavoo-player/master/logos/Mediaset27Twentyseven.it.png" channel="Mediaset27Twentyseven.it" group-title="TV Sat",TWENTYSEVEN
 https://geil.to/live/play/608774683
