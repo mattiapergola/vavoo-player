@@ -1,6 +1,44 @@
 #EXTM3U
-# Partite di oggi e stream Gist - generato il 2027-01-02 06:18 CET
-#EXTINF:-1 tvg-id="volley1" tvg-logo="https://assets-jpcust.jwpsrv.com/thumbnails/1Wfrx2Sr-480.jpg" tvg-name="Osaka Marvelous - Victorina Himeji | Round 11-A",Osaka Marvelous - Victorina Himeji | Round 11-A
+# Partite di oggi e stream Gist - generato il 2027-01-02 14:14 CET
+#EXTINF:-1 tvg-id="volley1" tvg-logo="https://assets-jpcust.jwpsrv.com/thumbnails/ZUHNS3Z0-480.jpg" tvg-name="Osaka Bluteon - Hokkaido Yellow Stars | Round 10-A",Osaka Bluteon - Hokkaido Yellow Stars | Round 10-A
 https://hugh.cdn.rumble.cloud/live/e6pv21nm/live-hls/fkd7-m83y/chunklist_i0_DVR.m3u8
-#EXTINF:-1 tvg-id="volley2" tvg-logo="https://i.postimg.cc/s2hcV2bV/SVLEAGUE.jpg" tvg-name="JT Marvelous F vs Himeji Victorina F, SV.League Women",JT Marvelous F vs Himeji Victorina F, SV.League Women
-https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite07.superabbit77hd.skin%2Fes%2Fvolleyball%2Fsv-league-women-2314292%2Fjt-marvelous-women-vs-himeji-victorina-w.html&redirect_stream=true&api_password=Milito22.
+#EXTINF:-1 tvg-id="volley2" tvg-logo="https://i.postimg.cc/50BKmDPX/vleague.jpg" tvg-name="Kepco vs KB Stars, Volleyball League",Kepco vs KB Stars, Volleyball League
+https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite07.superabbit77hd.skin%2Fes%2Fvolleyball%2Fvolleyball-league-2314293%2Fsuwon-kepco-vixtorm-vs-kb-stars.html&redirect_stream=true&api_password=Milito22.
+#EXTINF:-1 tvg-id="volley3" tvg-logo="https://i.postimg.cc/s2hcV2bV/SVLEAGUE.jpg" tvg-name="Denso Airybees F vs Gunma Bank Green Wings W, SV.League Women",Denso Airybees F vs Gunma Bank Green Wings W, SV.League Women
+https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite07.superabbit77hd.skin%2Fes%2Fvolleyball%2Fsv-league-women-2314294%2Fdenso-airybees-women-vs-gunma-bank-green-wings-w.html&redirect_stream=true&api_password=Milito22.
+#EXTINF:-1 tvg-id="volley4" tvg-logo="https://i.postimg.cc/s2hcV2bV/SVLEAGUE.jpg" tvg-name="Fragolad Kagoshima vs FC Tokyo, SV.League",Fragolad Kagoshima vs FC Tokyo, SV.League
+https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite07.superabbit77hd.skin%2Fes%2Fvolleyball%2Fsv-league-2314295%2Ffragolad-kagoshima-vs-fc-tokyo.html&redirect_stream=true&api_password=Milito22.
+#EXTINF:-1 tvg-id="volley5" tvg-logo="https://i.postimg.cc/s2hcV2bV/SVLEAGUE.jpg" tvg-name="Osaka Sakai vs Voreas Hokkaido, SV.League",Osaka Sakai vs Voreas Hokkaido, SV.League
+https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite07.superabbit77hd.skin%2Fes%2Fvolleyball%2Fsv-league-2314296%2Fosaka-sakai-vs-voreas-hokkaido.html&redirect_stream=true&api_password=Milito22.
+#EXTINF:-1 tvg-id="volley6" tvg-logo="https://i.postimg.cc/s2hcV2bV/SVLEAGUE.jpg" tvg-name="Toray Arrows vs Suntory Sunbirds, SV.League",Toray Arrows vs Suntory Sunbirds, SV.League
+https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite07.superabbit77hd.skin%2Fes%2Fvolleyball%2Fsv-league-2314297%2Ftoray-arrows-vs-suntory-sunbirds.html&redirect_stream=true&api_password=Milito22.
+#EXTINF:-1 tvg-id="volley7" tvg-logo="https://i.postimg.cc/50BKmDPX/vleague.jpg" tvg-name="IBK F vs Hungkuk F, Volleyball League Women",IBK F vs Hungkuk F, Volleyball League Women
+https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite07.superabbit77hd.skin%2Fes%2Fvolleyball%2Fvolleyball-league-women-2314298%2Fibk-women-vs-incheon-heungkuk-pink-spiders-women.html&redirect_stream=true&api_password=Milito22.
+#EXTINF:-1 tvg-id="volley8" tvg-logo="https://i.postimg.cc/s2hcV2bV/SVLEAGUE.jpg" tvg-name="Body Queenseis F vs Kurobe Aqua Fairies F, SV.League Women",Body Queenseis F vs Kurobe Aqua Fairies F, SV.League Women
+https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite07.superabbit77hd.skin%2Fes%2Fvolleyball%2Fsv-league-women-2314299%2Fbody-queenseis-women-vs-kurobe-aqua-fairies-women.html&redirect_stream=true&api_password=Milito22.
+#EXTINF:-1 tvg-id="volley9" tvg-logo="https://i.postimg.cc/s2hcV2bV/SVLEAGUE.jpg" tvg-name="Panasonic Panthers vs Hokkaido Yellow Stars, SV.League",Panasonic Panthers vs Hokkaido Yellow Stars, SV.League
+https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite07.superabbit77hd.skin%2Fes%2Fvolleyball%2Fsv-league-2314302%2Fpanasonic-panthers-vs-hokkaido-yellow-stars.html&redirect_stream=true&api_password=Milito22.
+#EXTINF:-1 tvg-id="volley10" tvg-logo="https://i.postimg.cc/YSdpCpgC/TAURON-Liga-landscape.png" tvg-name="Bydgoszcz F vs Mielec F, TAURON Liga Women",Bydgoszcz F vs Mielec F, TAURON Liga Women
+https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite07.superabbit77hd.skin%2Fes%2Fvolleyball%2Ftauron-liga-women-2314306%2Fbydgoszcz-women-vs-mielec-women.html&redirect_stream=true&api_password=Milito22.
+#EXTINF:-1 tvg-id="volley11" tvg-logo="https://i.postimg.cc/YSdpCpgC/TAURON-Liga-landscape.png" tvg-name="Politechnika Lublin vs Kedzierzyn-Kozle, PlusLiga",Politechnika Lublin vs Kedzierzyn-Kozle, PlusLiga
+https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite07.superabbit77hd.skin%2Fes%2Fvolleyball%2Fpoland-plus-liga-2314309%2Fpolitechnika-lublin-vs-kedzierzyn-kozle.html&redirect_stream=true&api_password=Milito22.
+#EXTINF:-1 tvg-id="volley12" tvg-logo="https://i.postimg.cc/W1rFzJbz/A2.jpg" tvg-name="Saturnia Acicastello vs Lagonegro, Serie A2",Saturnia Acicastello vs Lagonegro, Serie A2
+https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite07.superabbit77hd.skin%2Fes%2Fvolleyball%2Fitaly-serie-a2-2315111%2Fsaturnia-acicastello-vs-lagonegro.html&redirect_stream=true&api_password=Milito22.
+#EXTINF:-1 tvg-id="volley13" tvg-logo="https://i.postimg.cc/YSdpCpgC/TAURON-Liga-landscape.png" tvg-name="Gdansk vs Belchatow, PlusLiga",Gdansk vs Belchatow, PlusLiga
+https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite07.superabbit77hd.skin%2Fes%2Fvolleyball%2Fpoland-plus-liga-2315112%2Fgdansk-vs-belchatow.html&redirect_stream=true&api_password=Milito22.
+#EXTINF:-1 tvg-id="volley14" tvg-logo="https://i.postimg.cc/W1rFzJbz/A2.jpg" tvg-name="Evolution Green Aversa vs Ravenna, Serie A2",Evolution Green Aversa vs Ravenna, Serie A2
+https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite07.superabbit77hd.skin%2Fes%2Fvolleyball%2Fitaly-serie-a2-2315114%2Fevolution-green-aversa-vs-ravenna.html&redirect_stream=true&api_password=Milito22.
+#EXTINF:-1 tvg-id="volley15" tvg-logo="https://i.postimg.cc/K8FkK8K0/superleaguemen.png" tvg-name="Perugia vs Milano, SuperLega",Perugia vs Milano, SuperLega
+https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite07.superabbit77hd.skin%2Fes%2Fvolleyball%2Fitaly-super-lega-2315121%2Fperugia-vs-milano.html&redirect_stream=true&api_password=Milito22.
+#EXTINF:-1 tvg-id="volley16" tvg-logo="https://i.postimg.cc/YSdpCpgC/TAURON-Liga-landscape.png" tvg-name="LKS Lodz F vs Budowlani Lodz F, TAURON Liga Women",LKS Lodz F vs Budowlani Lodz F, TAURON Liga Women
+https://proxyfacilissimo.dpdns.org/extractor/video?host=fctv33&d=https%3A%2F%2Fsite07.superabbit77hd.skin%2Fes%2Fvolleyball%2Ftauron-liga-women-2315122%2Flks-lodz-women-vs-budowlani-lodz-women.html&redirect_stream=true&api_password=Milito22.
+#EXTINF:-1 tvg-id="volley17" tvg-logo="https://i.ytimg.com/vi/B356d2ielCE/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLAP8S3LuLshtY4oBkp2f73hMcbkkw" tvg-name="Kuzey Boru Genclik W vs Manisa BB W",Kuzey Boru Genclik W vs Manisa BB W
+https://omgtvreal.dpdns.org/yt-play?token=MattiaPergola00&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DB356d2ielCE
+#EXTINF:-1 tvg-id="volley18" tvg-logo="https://i.ytimg.com/vi/zdeMoIZaANo/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLDFbgU-GPVBgbGZKXLkNkbB88q7uQ" tvg-name="THY W vs Afyon Bld. Yuntas W",THY W vs Afyon Bld. Yuntas W
+https://omgtvreal.dpdns.org/yt-play?token=MattiaPergola00&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DzdeMoIZaANo
+#EXTINF:-1 tvg-id="volley19" tvg-logo="https://i.postimg.cc/k5YzJ8v3/sultan.png" tvg-name="Vakifbank W vs Goztepe W",Vakifbank W vs Goztepe W
+https://www.ecanlitvizle.live/trt-spor/
+#EXTINF:-1 tvg-id="volley20" tvg-logo="https://i.postimg.cc/k5YzJ8v3/sultan.png" tvg-name="Fenerbahce W vs Besiktas W",Fenerbahce W vs Besiktas W
+https://www.ecanlitvizle.live/trt-spor-yildiz/
+#EXTINF:-1 tvg-id="volley21" tvg-logo="https://i.ytimg.com/vi/9d0pv2H9cg4/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLDDCOabNNsQgwTYR-AOCUQNrZnf7A" tvg-name="Ilbank W vs Zeren Spor W",Ilbank W vs Zeren Spor W
+https://omgtvreal.dpdns.org/yt-play?token=MattiaPergola00&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D9d0pv2H9cg4
